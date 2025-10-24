@@ -1,0 +1,25 @@
+{
+  "version": "1.0",
+  "updated": "2025-10-24",
+  "modules": {
+    "feats": "https://raw.githubusercontent.com/willmvf-droid/Evermaze/main/Feats.json",
+    "races": "https://raw.githubusercontent.com/willmvf-droid/Evermaze/main/Races.json",
+    "equipment": "https://raw.githubusercontent.com/willmvf-droid/Evermaze/main/Equipment.json",
+    "origins": "https://raw.githubusercontent.com/willmvf-droid/Evermaze/main/Origins.json",
+    "spells": "https://raw.githubusercontent.com/willmvf-droid/Evermaze/main/Spells%201.json",
+    "classes": {
+      "barbarian": "https://raw.githubusercontent.com/willmvf-droid/Evermaze/main/Barbarian.json",
+      "cleric": "https://raw.githubusercontent.com/willmvf-droid/Evermaze/main/Cleric.json",
+      "druid": "https://raw.githubusercontent.com/willmvf-droid/Evermaze/main/Druid.json",
+      "fighter": "https://raw.githubusercontent.com/willmvf-droid/Evermaze/main/Fighter.json",
+      "monk": "https://raw.githubusercontent.com/willmvf-droid/Evermaze/main/Monk.json",
+      "paladin": "https://raw.githubusercontent.com/willmvf-droid/Evermaze/main/Paladin.json",
+      "ranger": "https://raw.githubusercontent.com/willmvf-droid/Evermaze/main/Ranger.json",
+      "rogue": "https://raw.githubusercontent.com/willmvf-droid/Evermaze/main/Rogue.json",
+      "sorcerer": "https://raw.githubusercontent.com/willmvf-droid/Evermaze/main/Sorcerer.json",
+      "warlock": "https://raw.githubusercontent.com/willmvf-droid/Evermaze/main/Warlock.json",
+      "wizard": "https://raw.githubusercontent.com/willmvf-droid/Evermaze/main/Wizard.json"
+    }
+  },
+  "notes": "Evermaze Character Generator + Gauntlet live data manifest. Update file URLs as new content is added (e.g., Spells 2.json, etc.)."
+}
