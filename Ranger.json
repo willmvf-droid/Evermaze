@@ -1,0 +1,666 @@
+{
+  "class_name": "Ranger",
+  "schema": "phb2024.class.v1",
+  "primary_ability": [
+    "Dexterity",
+    "Wisdom"
+  ],
+  "hit_dice": "1d10 per Ranger level",
+  "saving_throws": [
+    "Strength",
+    "Dexterity"
+  ],
+  "skill_proficiencies": {
+    "choose": 3,
+    "options": [
+      "Animal Handling",
+      "Athletics",
+      "Insight",
+      "Investigation",
+      "Nature",
+      "Perception",
+      "Stealth",
+      "Survival"
+    ]
+  },
+  "weapon_proficiencies": [
+    "Simple weapons",
+    "Martial weapons"
+  ],
+  "armor_training": [
+    "Light armor",
+    "Medium armor",
+    "Shields"
+  ],
+  "tool_proficiencies": [],
+  "starting_equipment": {
+    "option_a": [
+      "Studded Leather Armor",
+      "Scimitar",
+      "Shortsword",
+      "Longbow",
+      "20 Arrows",
+      "Quiver",
+      "Druidic Focus (sprig of mistletoe)",
+      "Explorer’s Pack",
+      "7 GP"
+    ],
+    "option_b": [
+      "150 GP"
+    ]
+  },
+  "spellcasting": {
+    "ability": "Wisdom",
+    "focus": "Druidic Focus",
+    "prepared_spells_progression_note": "Prepared spells count = table value; choose any Ranger spells of levels you have slots for.",
+    "spells": {
+      "level_1": [
+        {
+          "name": "Alarm",
+          "school": "Abjuration",
+          "special": [
+            "R"
+          ]
+        },
+        {
+          "name": "Animal Friendship",
+          "school": "Enchantment",
+          "special": []
+        },
+        {
+          "name": "Cure Wounds",
+          "school": "Abjuration",
+          "special": []
+        },
+        {
+          "name": "Detect Magic",
+          "school": "Divination",
+          "special": [
+            "C",
+            "R"
+          ]
+        },
+        {
+          "name": "Detect Poison and Disease",
+          "school": "Divination",
+          "special": [
+            "C",
+            "R"
+          ]
+        },
+        {
+          "name": "Ensnaring Strike",
+          "school": "Conjuration",
+          "special": [
+            "C"
+          ]
+        },
+        {
+          "name": "Entangle",
+          "school": "Conjuration",
+          "special": [
+            "C"
+          ]
+        },
+        {
+          "name": "Fog Cloud",
+          "school": "Conjuration",
+          "special": [
+            "C"
+          ]
+        },
+        {
+          "name": "Goodberry",
+          "school": "Conjuration",
+          "special": []
+        },
+        {
+          "name": "Hail of Thorns",
+          "school": "Conjuration",
+          "special": [
+            "C"
+          ]
+        },
+        {
+          "name": "Hunter’s Mark",
+          "school": "Divination",
+          "special": [
+            "C"
+          ]
+        },
+        {
+          "name": "Jump",
+          "school": "Transmutation",
+          "special": []
+        },
+        {
+          "name": "Longstrider",
+          "school": "Transmutation",
+          "special": []
+        },
+        {
+          "name": "Speak with Animals",
+          "school": "Divination",
+          "special": [
+            "R"
+          ]
+        }
+      ],
+      "level_2": [
+        {
+          "name": "Aid",
+          "school": "Abjuration",
+          "special": []
+        },
+        {
+          "name": "Animal Messenger",
+          "school": "Enchantment",
+          "special": [
+            "R"
+          ]
+        },
+        {
+          "name": "Barkskin",
+          "school": "Transmutation",
+          "special": [
+            "C"
+          ]
+        },
+        {
+          "name": "Beast Sense",
+          "school": "Divination",
+          "special": [
+            "R",
+            "C"
+          ]
+        },
+        {
+          "name": "Cordon of Arrows",
+          "school": "Transmutation",
+          "special": []
+        },
+        {
+          "name": "Darkvision",
+          "school": "Transmutation",
+          "special": []
+        },
+        {
+          "name": "Enhance Ability",
+          "school": "Transmutation",
+          "special": []
+        },
+        {
+          "name": "Find Traps",
+          "school": "Divination",
+          "special": []
+        },
+        {
+          "name": "Gust of Wind",
+          "school": "Evocation",
+          "special": [
+            "C"
+          ]
+        },
+        {
+          "name": "Lesser Restoration",
+          "school": "Abjuration",
+          "special": []
+        },
+        {
+          "name": "Locate Animals or Plants",
+          "school": "Divination",
+          "special": [
+            "R"
+          ]
+        },
+        {
+          "name": "Locate Object",
+          "school": "Divination",
+          "special": [
+            "C"
+          ]
+        },
+        {
+          "name": "Magic Weapon",
+          "school": "Transmutation",
+          "special": []
+        },
+        {
+          "name": "Pass without Trace",
+          "school": "Abjuration",
+          "special": [
+            "C"
+          ]
+        },
+        {
+          "name": "Protection from Poison",
+          "school": "Abjuration",
+          "special": []
+        },
+        {
+          "name": "Silence",
+          "school": "Illusion",
+          "special": [
+            "C",
+            "R"
+          ]
+        },
+        {
+          "name": "Spike Growth",
+          "school": "Transmutation",
+          "special": [
+            "C"
+          ]
+        },
+        {
+          "name": "Summon Beast",
+          "school": "Conjuration",
+          "special": [
+            "C",
+            "M"
+          ]
+        }
+      ],
+      "level_3": [
+        {
+          "name": "Conjure Animals",
+          "school": "Conjuration",
+          "special": []
+        },
+        {
+          "name": "Conjure Barrage",
+          "school": "Conjuration",
+          "special": []
+        },
+        {
+          "name": "Daylight",
+          "school": "Evocation",
+          "special": []
+        },
+        {
+          "name": "Dispel Magic",
+          "school": "Abjuration",
+          "special": []
+        },
+        {
+          "name": "Elemental Weapon",
+          "school": "Transmutation",
+          "special": [
+            "C"
+          ]
+        },
+        {
+          "name": "Lightning Arrow",
+          "school": "Transmutation",
+          "special": []
+        }
+      ],
+      "level_4": [
+        {
+          "name": "Conjure Woodland Beings",
+          "school": "Conjuration",
+          "special": [
+            "C"
+          ]
+        },
+        {
+          "name": "Dominate Beast",
+          "school": "Enchantment",
+          "special": [
+            "C"
+          ]
+        },
+        {
+          "name": "Freedom of Movement",
+          "school": "Abjuration",
+          "special": []
+        },
+        {
+          "name": "Grasping Vine",
+          "school": "Conjuration",
+          "special": [
+            "C"
+          ]
+        },
+        {
+          "name": "Locate Creature",
+          "school": "Divination",
+          "special": [
+            "C"
+          ]
+        },
+        {
+          "name": "Stoneskin",
+          "school": "Transmutation",
+          "special": [
+            "C",
+            "M"
+          ]
+        },
+        {
+          "name": "Summon Elemental",
+          "school": "Conjuration",
+          "special": [
+            "C",
+            "M"
+          ]
+        }
+      ],
+      "level_5": [
+        {
+          "name": "Commune with Nature",
+          "school": "Divination",
+          "special": [
+            "R"
+          ]
+        },
+        {
+          "name": "Conjure Volley",
+          "school": "Conjuration",
+          "special": []
+        },
+        {
+          "name": "Greater Restoration",
+          "school": "Abjuration",
+          "special": [
+            "M"
+          ]
+        },
+        {
+          "name": "Steel Wind Strike",
+          "school": "Conjuration",
+          "special": []
+        },
+        {
+          "name": "Swift Quiver",
+          "school": "Transmutation",
+          "special": [
+            "C",
+            "M"
+          ]
+        },
+        {
+          "name": "Tree Stride",
+          "school": "Conjuration",
+          "special": [
+            "C"
+          ]
+        }
+      ]
+    }
+  },
+  "feature_ladder": [
+    {
+      "level": 1,
+      "features": [
+        "Spellcasting",
+        "Favored Enemy",
+        "Weapon Mastery"
+      ]
+    },
+    {
+      "level": 2,
+      "features": [
+        "Deft Explorer",
+        "Fighting Style"
+      ]
+    },
+    {
+      "level": 3,
+      "features": [
+        "Ranger Subclass"
+      ]
+    },
+    {
+      "level": 4,
+      "features": [
+        "Ability Score Improvement"
+      ]
+    },
+    {
+      "level": 5,
+      "features": [
+        "Extra Attack"
+      ]
+    },
+    {
+      "level": 6,
+      "features": [
+        "Roving"
+      ]
+    },
+    {
+      "level": 7,
+      "features": [
+        "Subclass feature"
+      ]
+    },
+    {
+      "level": 8,
+      "features": [
+        "Ability Score Improvement"
+      ]
+    },
+    {
+      "level": 9,
+      "features": [
+        "Expertise"
+      ]
+    },
+    {
+      "level": 10,
+      "features": [
+        "Tireless"
+      ]
+    },
+    {
+      "level": 11,
+      "features": [
+        "Subclass feature"
+      ]
+    },
+    {
+      "level": 12,
+      "features": [
+        "Ability Score Improvement"
+      ]
+    },
+    {
+      "level": 13,
+      "features": [
+        "Relentless Hunter"
+      ]
+    },
+    {
+      "level": 14,
+      "features": [
+        "Nature’s Veil"
+      ]
+    },
+    {
+      "level": 15,
+      "features": [
+        "Subclass feature"
+      ]
+    },
+    {
+      "level": 16,
+      "features": [
+        "Ability Score Improvement"
+      ]
+    },
+    {
+      "level": 17,
+      "features": [
+        "Precise Hunter"
+      ]
+    },
+    {
+      "level": 18,
+      "features": [
+        "Feral Senses"
+      ]
+    },
+    {
+      "level": 19,
+      "features": [
+        "Epic Boon"
+      ]
+    },
+    {
+      "level": 20,
+      "features": [
+        "Foe Slayer"
+      ]
+    }
+  ],
+  "favored_enemy": {
+    "always_prepared": "Hunter’s Mark",
+    "free_casts_per_long_rest_by_level": {
+      "1": 2,
+      "5": 3,
+      "9": 4,
+      "13": 5,
+      "17": 6
+    }
+  },
+  "subclasses": {
+    "Beast Master": {
+      "level_3_feature": "Primal Companion",
+      "primal_companion_variants": {
+        "Beast of the Land": {
+          "size": "Medium",
+          "alignment": "Neutral",
+          "ac": "13 + Wisdom modifier",
+          "hp": "5 + (5 × Ranger level)",
+          "hit_dice": "d8 × Ranger level",
+          "speed": {
+            "walk": 40,
+            "climb": 40
+          },
+          "senses": [
+            "Darkvision 60 ft.",
+            "Passive Perception 12"
+          ],
+          "traits": [
+            "Primal Bond: Add your Proficiency Bonus to any ability check or saving throw the beast makes."
+          ],
+          "actions": [
+            "Beast’s Strike: Melee Weapon Attack, to hit = your spell attack modifier, reach 5 ft.; Hit: 1d8 + 2 + Wisdom modifier Bludgeoning/Piercing/Slashing (chosen), or if it moved at least 20 ft straight before the hit, +1d6 damage and the target is Prone if Large or smaller (STR save negates prone)."
+          ]
+        },
+        "Beast of the Sky": {
+          "size": "Small",
+          "alignment": "Neutral",
+          "ac": "13 + Wisdom modifier",
+          "hp": "5 + (5 × Ranger level)",
+          "hit_dice": "d8 × Ranger level",
+          "speed": {
+            "walk": 10,
+            "fly": 60
+          },
+          "senses": [
+            "Darkvision 60 ft.",
+            "Passive Perception 10"
+          ],
+          "traits": [
+            "Flyby: The beast doesn’t provoke Opportunity Attacks when it flies out of an enemy’s reach.",
+            "Primal Bond: Add your Proficiency Bonus to any ability check or saving throw the beast makes."
+          ],
+          "actions": [
+            "Beast’s Strike: Melee Weapon Attack, reach 5 ft.; Hit: 1d4 + 3 + Wisdom modifier Slashing."
+          ]
+        },
+        "Beast of the Sea": {
+          "size": "Medium",
+          "alignment": "Neutral",
+          "ac": "13 + Wisdom modifier",
+          "hp": "5 + (5 × Ranger level)",
+          "hit_dice": "d8 × Ranger level",
+          "speed": {
+            "walk": 5,
+            "swim": 60
+          },
+          "senses": [
+            "Darkvision 90 ft.",
+            "Passive Perception 12"
+          ],
+          "traits": [
+            "Amphibious: The beast can breathe air and water.",
+            "Primal Bond: Add your Proficiency Bonus to any ability check or saving throw the beast makes."
+          ],
+          "actions": [
+            "Beast’s Strike: Melee Weapon Attack, reach 5 ft.; Hit: 1d6 + 2 + Wisdom modifier Bludgeoning or Piercing; if target is Large or smaller, it is Grappled (escape DC = your spell save DC)."
+          ]
+        }
+      },
+      "level_7_feature": "Exceptional Training",
+      "level_11_feature": "Bestial Fury",
+      "level_15_feature": "Share Spells"
+    },
+    "Fey Wanderer": {
+      "level_3_features": [
+        "Dreadful Strikes",
+        "Fey Wanderer Spells",
+        "Otherworldly Glamour"
+      ],
+      "spells": {
+        "3": [
+          "Charm Person"
+        ],
+        "5": [
+          "Misty Step"
+        ],
+        "9": [
+          "Summon Fey"
+        ],
+        "13": [
+          "Dimension Door"
+        ],
+        "17": [
+          "Mislead"
+        ]
+      },
+      "level_7_feature": "Beguiling Twist",
+      "level_11_feature": "Fey Reinforcements",
+      "level_15_feature": "Misty Wanderer"
+    },
+    "Gloom Stalker": {
+      "spells": {
+        "3": [
+          "Disguise Self"
+        ],
+        "5": [
+          "Rope Trick"
+        ],
+        "9": [
+          "Fear"
+        ],
+        "13": [
+          "Greater Invisibility"
+        ],
+        "17": [
+          "Seeming"
+        ]
+      },
+      "level_3_features": [
+        "Dread Ambusher",
+        "Umbral Sight"
+      ],
+      "level_7_feature": "Iron Mind",
+      "level_11_feature": "Stalker’s Flurry",
+      "level_15_feature": "Shadowy Dodge"
+    },
+    "Hunter": {
+      "level_3_features": [
+        "Hunter’s Lore",
+        "Hunter’s Prey (Colossus Slayer / Horde Breaker)"
+      ],
+      "level_7_features": [
+        "Defensive Tactics (Escape the Horde / Multiattack Defense)"
+      ],
+      "level_11_feature": "Superior Hunter’s Prey",
+      "level_15_feature": "Superior Hunter’s Defense"
+    }
+  }
+}

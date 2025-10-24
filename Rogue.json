@@ -1,0 +1,188 @@
+{
+  "class": "Rogue",
+  "primary_ability": "Dexterity",
+  "hit_die": "d8",
+  "saving_throws": [
+    "Dexterity",
+    "Intelligence"
+  ],
+  "armor_training": [
+    "Light armor"
+  ],
+  "weapon_proficiencies": [
+    "Simple weapons",
+    "Martial weapons with Finesse or Light property"
+  ],
+  "tool_proficiencies": [
+    "Thieves\u2019 Tools"
+  ],
+  "skill_proficiencies": {
+    "choose": 4,
+    "options": [
+      "Acrobatics",
+      "Athletics",
+      "Deception",
+      "Insight",
+      "Intimidation",
+      "Investigation",
+      "Perception",
+      "Persuasion",
+      "Sleight of Hand",
+      "Stealth"
+    ]
+  },
+  "starting_equipment": {
+    "option_a": [
+      "Leather Armor",
+      "2 Daggers",
+      "Shortsword",
+      "Shortbow",
+      "20 Arrows",
+      "Quiver",
+      "Thieves\u2019 Tools",
+      "Burglar\u2019s Pack",
+      "8 GP"
+    ],
+    "option_b": [
+      "100 GP"
+    ]
+  },
+  "features": {
+    "1": [
+      "Expertise",
+      "Sneak Attack",
+      "Thieves\u2019 Cant",
+      "Weapon Mastery"
+    ],
+    "2": [
+      "Cunning Action"
+    ],
+    "3": [
+      "Rogue Subclass",
+      "Steady Aim"
+    ],
+    "4": [
+      "Ability Score Improvement"
+    ],
+    "5": [
+      "Cunning Strike",
+      "Uncanny Dodge"
+    ],
+    "6": [
+      "Expertise"
+    ],
+    "7": [
+      "Evasion",
+      "Reliable Talent"
+    ],
+    "8": [
+      "Ability Score Improvement"
+    ],
+    "9": [
+      "Subclass Feature"
+    ],
+    "10": [
+      "Ability Score Improvement"
+    ],
+    "11": [
+      "Improved Cunning Strike"
+    ],
+    "12": [
+      "Ability Score Improvement"
+    ],
+    "13": [
+      "Subclass Feature"
+    ],
+    "14": [
+      "Devious Strikes"
+    ],
+    "15": [
+      "Slippery Mind"
+    ],
+    "16": [
+      "Ability Score Improvement"
+    ],
+    "17": [
+      "Subclass Feature"
+    ],
+    "18": [
+      "Elusive"
+    ],
+    "19": [
+      "Epic Boon"
+    ],
+    "20": [
+      "Stroke of Luck"
+    ]
+  },
+  "subclasses": {
+    "Arcane Trickster": {
+      "features": {
+        "3": [
+          "Spellcasting",
+          "Mage Hand Legerdemain"
+        ],
+        "9": [
+          "Magical Ambush"
+        ],
+        "13": [
+          "Versatile Trickster"
+        ],
+        "17": [
+          "Spell Thief"
+        ]
+      }
+    },
+    "Assassin": {
+      "features": {
+        "3": [
+          "Assassinate",
+          "Assassin\u2019s Tools"
+        ],
+        "9": [
+          "Infiltration Expertise"
+        ],
+        "13": [
+          "Envenom Weapons"
+        ],
+        "17": [
+          "Death Strike"
+        ]
+      }
+    },
+    "Soulknife": {
+      "features": {
+        "3": [
+          "Psionic Power",
+          "Psychic Blades"
+        ],
+        "9": [
+          "Soul Blades"
+        ],
+        "13": [
+          "Psychic Veil"
+        ],
+        "17": [
+          "Rend Mind"
+        ]
+      }
+    },
+    "Thief": {
+      "features": {
+        "3": [
+          "Fast Hands",
+          "Second-Story Work"
+        ],
+        "9": [
+          "Supreme Sneak"
+        ],
+        "13": [
+          "Use Magic Device"
+        ],
+        "17": [
+          "Thief\u2019s Reflexes"
+        ]
+      }
+    }
+  }
+}

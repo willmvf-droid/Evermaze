@@ -1,0 +1,439 @@
+{
+  "metadata": {
+    "title": "Races",
+    "ruleset": "PHB 2024",
+    "source_pages": "Chapter 4: Character Origins (Aasimar \u2192 Tiefling)",
+    "timestamp_utc": "2025-10-24T18:29:06Z"
+  },
+  "races": [
+    {
+      "name": "Aasimar",
+      "type": "Humanoid",
+      "size": [
+        "Medium",
+        "Small"
+      ],
+      "speed": {
+        "walk": 30
+      },
+      "darkvision": 60,
+      "languages": null,
+      "traits": [
+        {
+          "title": "Celestial Resistance",
+          "text": "You have resistance to Necrotic and Radiant damage."
+        },
+        {
+          "title": "Darkvision",
+          "text": "You have Darkvision with a range of 60 feet."
+        },
+        {
+          "title": "Healing Hands",
+          "text": "As a Magic action, touch a creature and roll a number of d4s equal to your Proficiency Bonus. The creature regains HP equal to the total. Once you use this trait, you can\u2019t use it again until you finish a Long Rest."
+        },
+        {
+          "title": "Light Bearer",
+          "text": "You know the Light cantrip. Charisma is your spellcasting ability for it."
+        },
+        {
+          "title": "Celestial Revelation (3rd level)",
+          "text": "As a Bonus Action, transform for 1 minute (no action to end; 1/Long Rest). During the transformation, once on your turn when you deal damage with an attack or a spell, you can deal extra damage equal to your Proficiency Bonus. Choose one option when you transform: Heavenly Wings (gain Fly Speed equal to your Speed), Inner Radiance (shedding bright light 10 ft and dim 10 ft; at end of each of your turns, creatures within 10 ft take Radiant damage equal to your PB), or Necrotic Shroud (creatures other than allies within 10 ft must succeed on a CHA save, DC 8 + CHA mod + PB, or be Frightened until the end of your next turn). The extra damage type is Radiant for Heavenly Wings or Inner Radiance, or Necrotic for Necrotic Shroud."
+        }
+      ]
+    },
+    {
+      "name": "Dragonborn",
+      "type": "Humanoid",
+      "size": [
+        "Medium"
+      ],
+      "speed": {
+        "walk": 30
+      },
+      "darkvision": 60,
+      "traits": [
+        {
+          "title": "Draconic Ancestry",
+          "text": "Choose a dragon. It determines your Breath Weapon damage type and your damage resistance."
+        },
+        {
+          "title": "Breath Weapon",
+          "text": "When you take the Attack action, replace one attack with a 15\u2011foot Cone or 30\u2011foot by 5\u2011foot Line exhalation (choose each time). Creatures make a DEX save (DC 8 + CON mod + PB). On a failure take 1d10 damage of your ancestry\u2019s type (half on success). Damage increases to 2d10 at level 5, 3d10 at 11, and 4d10 at 17. Uses equal to PB per Long Rest."
+        },
+        {
+          "title": "Damage Resistance",
+          "text": "You have resistance to the damage type determined by your ancestry."
+        },
+        {
+          "title": "Draconic Flight (5th level)",
+          "text": "As a Bonus Action, manifest spectral wings for 10 minutes, gaining a Fly Speed equal to your Speed (no action to end). 1/Long Rest."
+        }
+      ],
+      "tables": {
+        "draconic_ancestors": [
+          {
+            "dragon": "Black",
+            "damage": "Acid"
+          },
+          {
+            "dragon": "Blue",
+            "damage": "Lightning"
+          },
+          {
+            "dragon": "Brass",
+            "damage": "Fire"
+          },
+          {
+            "dragon": "Bronze",
+            "damage": "Lightning"
+          },
+          {
+            "dragon": "Copper",
+            "damage": "Acid"
+          },
+          {
+            "dragon": "Gold",
+            "damage": "Fire"
+          },
+          {
+            "dragon": "Green",
+            "damage": "Poison"
+          },
+          {
+            "dragon": "Red",
+            "damage": "Fire"
+          },
+          {
+            "dragon": "Silver",
+            "damage": "Cold"
+          },
+          {
+            "dragon": "White",
+            "damage": "Cold"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Dwarf",
+      "type": "Humanoid",
+      "size": [
+        "Medium"
+      ],
+      "speed": {
+        "walk": 30
+      },
+      "darkvision": 120,
+      "traits": [
+        {
+          "title": "Dwarven Resilience",
+          "text": "You have resistance to Poison damage. You also have advantage on saving throws you make to avoid or end the Poisoned condition."
+        },
+        {
+          "title": "Dwarven Toughness",
+          "text": "Your hit point maximum increases by 1, and it increases by 1 again whenever you gain a level."
+        },
+        {
+          "title": "Stonecunning",
+          "text": "As a Bonus Action, you gain Tremorsense with a range of 60 feet for 10 minutes while on a stone surface (natural or worked). Uses equal to PB per Long Rest."
+        }
+      ]
+    },
+    {
+      "name": "Elf",
+      "type": "Humanoid",
+      "size": [
+        "Medium"
+      ],
+      "speed": {
+        "walk": 30
+      },
+      "darkvision": 60,
+      "lineages": [
+        {
+          "name": "Drow",
+          "level_1": [
+            "Darkvision increases to 120 ft",
+            "You know the Dancing Lights cantrip"
+          ],
+          "level_3": [
+            "Faerie Fire"
+          ],
+          "level_5": [
+            "Darkness"
+          ]
+        },
+        {
+          "name": "High Elf",
+          "level_1": [
+            "You know the Prestidigitation cantrip (you can replace it with a different Wizard cantrip whenever you finish a Long Rest)"
+          ],
+          "level_3": [
+            "Detect Magic"
+          ],
+          "level_5": [
+            "Misty Step"
+          ]
+        },
+        {
+          "name": "Wood Elf",
+          "level_1": [
+            "Your Speed increases to 35 feet",
+            "You know the Druidcraft cantrip"
+          ],
+          "level_3": [
+            "Longstrider"
+          ],
+          "level_5": [
+            "Pass without Trace"
+          ]
+        }
+      ],
+      "traits": [
+        {
+          "title": "Fey Ancestry",
+          "text": "You have advantage on saving throws you make to avoid or end the Charmed condition."
+        },
+        {
+          "title": "Keen Senses",
+          "text": "You have proficiency in the Insight, Perception, or Survival skill (your choice)."
+        },
+        {
+          "title": "Trance",
+          "text": "You don\u2019t need to sleep and magic can\u2019t put you to sleep. You can finish a Long Rest in 4 hours by meditating, during which you retain consciousness."
+        },
+        {
+          "title": "Elven Lineage Spells",
+          "text": "At 3rd and 5th level, you gain higher-level spells shown by your chosen lineage. You always have the spell prepared and can cast it without a spell slot once per Long Rest, or using spell slots. Choose INT, WIS, or CHA as the spellcasting ability for these spells when you select your lineage."
+        }
+      ]
+    },
+    {
+      "name": "Gnome",
+      "type": "Humanoid",
+      "size": [
+        "Small"
+      ],
+      "speed": {
+        "walk": 30
+      },
+      "darkvision": 60,
+      "lineages": [
+        {
+          "name": "Forest Gnome",
+          "features": [
+            "You know the Minor Illusion cantrip.",
+            "You always have the Speak with Animals spell prepared. You can cast it PB times per Long Rest without a spell slot, or with spell slots.",
+            "Choose INT, WIS, or CHA as the spellcasting ability for these spells when you select this lineage."
+          ]
+        },
+        {
+          "name": "Rock Gnome",
+          "features": [
+            "You know the Mending and Prestidigitation cantrips.",
+            "You can spend 10 minutes casting Prestidigitation to create a Tiny clockwork device (AC 5, 1 HP). It produces one chosen Prestidigitation effect when a creature uses a Bonus Action to activate it by touch. You can maintain up to three such devices; each falls apart 8 hours after creation or when dismantled as a Utilize action."
+          ]
+        }
+      ],
+      "traits": [
+        {
+          "title": "Gnomish Cunning",
+          "text": "You have advantage on Intelligence, Wisdom, and Charisma saving throws."
+        }
+      ]
+    },
+    {
+      "name": "Goliath",
+      "type": "Humanoid",
+      "size": [
+        "Medium"
+      ],
+      "speed": {
+        "walk": 35
+      },
+      "traits": [
+        {
+          "title": "Giant Ancestry",
+          "text": "Choose one supernatural boon (Cloud\u2019s Jaunt, Fire\u2019s Burn, Frost\u2019s Chill, Hill\u2019s Tumble, Stone\u2019s Endurance, or Storm\u2019s Thunder). You can use the chosen benefit a number of times equal to your PB per Long Rest."
+        },
+        {
+          "title": "Large Form (5th level)",
+          "text": "As a Bonus Action, become Large for 10 minutes if there is room. During the transformation you have advantage on Strength checks and your Speed increases by 10 feet. 1/Long Rest."
+        },
+        {
+          "title": "Powerful Build",
+          "text": "You have advantage on any saving throw you make to end the Grappled condition. You also count as one size larger when determining your carrying capacity."
+        }
+      ],
+      "giant_boons": [
+        {
+          "name": "Cloud\u2019s Jaunt (Cloud Giant)",
+          "text": "As a Bonus Action, magically teleport up to 30 feet to an unoccupied space you can see."
+        },
+        {
+          "name": "Fire\u2019s Burn (Fire Giant)",
+          "text": "When you hit a target with an attack and deal damage to it, you can also deal 1d10 Fire damage to that target."
+        },
+        {
+          "name": "Frost\u2019s Chill (Frost Giant)",
+          "text": "When you hit a target with an attack and deal damage to it, you can also deal 1d6 Cold damage and reduce the target\u2019s Speed by 10 feet until the start of your next turn."
+        },
+        {
+          "name": "Hill\u2019s Tumble (Hill Giant)",
+          "text": "When you hit a Large or smaller creature with an attack and deal damage to it, you can give that target the Prone condition."
+        },
+        {
+          "name": "Stone\u2019s Endurance (Stone Giant)",
+          "text": "When you take damage, you can use a Reaction to roll 1d12 + your CON modifier and reduce the damage by the total."
+        },
+        {
+          "name": "Storm\u2019s Thunder (Storm Giant)",
+          "text": "When you take damage from a creature within 60 feet of you, you can use a Reaction to deal 1d8 Thunder damage to that creature."
+        }
+      ]
+    },
+    {
+      "name": "Halfling",
+      "type": "Humanoid",
+      "size": [
+        "Small"
+      ],
+      "speed": {
+        "walk": 30
+      },
+      "traits": [
+        {
+          "title": "Brave",
+          "text": "You have advantage on saving throws you make to avoid or end the Frightened condition."
+        },
+        {
+          "title": "Halfling Nimbleness",
+          "text": "You can move through the space of any creature that is at least one size larger than you, but you can\u2019t stop there."
+        },
+        {
+          "title": "Luck",
+          "text": "When you roll a 1 on the d20 of a D20 Test, you can reroll the die, and you must use the new roll."
+        },
+        {
+          "title": "Naturally Stealthy",
+          "text": "You can take the Hide action even when you are obscured only by a creature that is at least one size larger than you."
+        }
+      ]
+    },
+    {
+      "name": "Human",
+      "type": "Humanoid",
+      "size": [
+        "Medium",
+        "Small"
+      ],
+      "speed": {
+        "walk": 30
+      },
+      "traits": [
+        {
+          "title": "Resourceful",
+          "text": "You gain Heroic Inspiration whenever you finish a Long Rest."
+        },
+        {
+          "title": "Skillful",
+          "text": "You gain proficiency in one skill of your choice."
+        },
+        {
+          "title": "Versatile",
+          "text": "You gain an Origin feat of your choice."
+        }
+      ]
+    },
+    {
+      "name": "Orc",
+      "type": "Humanoid",
+      "size": [
+        "Medium"
+      ],
+      "speed": {
+        "walk": 30
+      },
+      "darkvision": 120,
+      "traits": [
+        {
+          "title": "Adrenaline Rush",
+          "text": "You can take the Dash action as a Bonus Action, and when you do, you gain Temporary Hit Points equal to your PB. Uses equal to PB per Short or Long Rest."
+        },
+        {
+          "title": "Relentless Endurance",
+          "text": "When you are reduced to 0 HP but not killed outright, you can drop to 1 HP instead. Once you use this trait, you can\u2019t use it again until you finish a Long Rest."
+        }
+      ]
+    },
+    {
+      "name": "Tiefling",
+      "type": "Humanoid",
+      "size": [
+        "Medium",
+        "Small"
+      ],
+      "speed": {
+        "walk": 30
+      },
+      "darkvision": 60,
+      "legacies": [
+        {
+          "name": "Abyssal",
+          "resistance": "Poison",
+          "spells": {
+            "level_1": [
+              "Poison Spray (cantrip)"
+            ],
+            "level_3": [
+              "Ray of Sickness"
+            ],
+            "level_5": [
+              "Hold Person"
+            ]
+          }
+        },
+        {
+          "name": "Chthonic",
+          "resistance": "Necrotic",
+          "spells": {
+            "level_1": [
+              "Chill Touch (cantrip)"
+            ],
+            "level_3": [
+              "False Life"
+            ],
+            "level_5": [
+              "Ray of Enfeeblement"
+            ]
+          }
+        },
+        {
+          "name": "Infernal",
+          "resistance": "Fire",
+          "spells": {
+            "level_1": [
+              "Fire Bolt (cantrip)"
+            ],
+            "level_3": [
+              "Hellish Rebuke"
+            ],
+            "level_5": [
+              "Darkness"
+            ]
+          }
+        }
+      ],
+      "traits": [
+        {
+          "title": "Fiendish Legacy",
+          "text": "Choose Abyssal, Chthonic, or Infernal. You gain the listed resistance, a cantrip at 1st level, and spells at 3rd and 5th. You always have these spells prepared and can cast each 1/Long Rest without a slot, or with spell slots. Choose INT, WIS, or CHA as the spellcasting ability for these spells when you select the legacy."
+        },
+        {
+          "title": "Otherworldly Presence",
+          "text": "You know the Thaumaturgy cantrip; it uses the same spellcasting ability chosen for your Fiendish Legacy."
+        }
+      ]
+    }
+  ]
+}

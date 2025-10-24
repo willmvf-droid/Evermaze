@@ -1,0 +1,76 @@
+{
+  "class_name": "Cleric",
+  "ruleset": "PHB 2024 RAW",
+  "proficiencies": {
+    "armor": ["Light Armor", "Medium Armor", "Shields"],
+    "weapons": ["Simple Weapons"],
+    "tools": [],
+    "saving_throws": ["Wisdom", "Charisma"],
+    "skills_choose": 2,
+    "skills_from": ["History (INT)", "Insight (WIS)", "Medicine (WIS)", "Persuasion (CHA)", "Religion (INT)"]
+  },
+  "spellcasting": {
+    "ability": "Wisdom",
+    "cantrips_by_level": { "1": 3, "4": 4, "10": 5 },
+    "prepared_formula": "WIS_mod + class_level",
+    "slots_table_ref": "cleric_slots_1_20"
+  },
+  "orders": {
+    "Protector": { "description": "Martial Weapons and Heavy Armor proficiency." },
+    "Thaumaturge": { "description": "Gain one additional Cleric cantrip. Add Wisdom modifier (minimum +1) to Arcana or Religion checks." }
+  },
+  "features_by_level": {
+    "1": [
+      { "name": "Spellcasting", "text_ref": "PHB2024.Cleric.Spellcasting" },
+      { "name": "Divine Order", "options": ["Protector", "Thaumaturge"], "text_ref": "PHB2024.Cleric.DivineOrder" }
+    ],
+    "2": [
+      { "name": "Channel Divinity (2 uses)", "text_ref": "PHB2024.Cleric.ChannelDivinity" },
+      { "name": "Divine Spark", "kind": "Channel", "text_ref": "PHB2024.Cleric.DivineSpark" },
+      { "name": "Turn Undead", "kind": "Channel", "text_ref": "PHB2024.Cleric.TurnUndead" }
+    ],
+    "3": [
+      { "name": "Subclass Feature", "text_ref": "PHB2024.Cleric.Subclass" }
+    ],
+    "4": [{ "name": "Ability Score Improvement", "text_ref": "PHB2024.Cleric.ASI" }],
+    "5": [{ "name": "Sear Undead", "text_ref": "PHB2024.Cleric.SearUndead" }],
+    "7": [{ "name": "Blessed Strikes", "choice": ["Divine Strike", "Potent Spellcasting"], "text_ref": "PHB2024.Cleric.BlessedStrikes" }],
+    "10": [{ "name": "Divine Intervention", "text_ref": "PHB2024.Cleric.DivineIntervention" }],
+    "14": [{ "name": "Improved Blessed Strikes", "text_ref": "PHB2024.Cleric.ImprovedBlessedStrikes" }],
+    "19": [{ "name": "Epic Boon", "text_ref": "PHB2024.Cleric.EpicBoon" }],
+    "20": [{ "name": "Greater Divine Intervention", "text_ref": "PHB2024.Cleric.GreaterDivineIntervention" }]
+  },
+  "subclasses": {
+    "Light": {
+      "domain_spells_by_level": {
+        "3": ["Burning Hands", "Faerie Fire"],
+        "5": ["Scorching Ray", "See Invisibility"],
+        "7": ["Daylight", "Fireball"],
+        "9": ["Arcane Eye", "Wall of Fire"],
+        "11": ["Flame Strike", "Scrying"]
+      },
+      "features_by_level": {
+        "3": [
+          { "name": "Radiance of the Dawn", "kind": "Channel", "text_ref": "PHB2024.Light.RadianceOfTheDawn" },
+          { "name": "Warding Flare", "uses": "WIS_mod (min 1)/Short Rest", "text_ref": "PHB2024.Light.WardingFlare" }
+        ],
+        "6": [{ "name": "Improved Warding Flare", "text_ref": "PHB2024.Light.ImprovedWardingFlare" }],
+        "17": [{ "name": "Corona of Light", "uses": "WIS_mod/Long Rest", "text_ref": "PHB2024.Light.CoronaOfLight" }]
+      }
+    }
+  },
+  "tables": {
+    "cleric_slots_1_20": [
+      { "level": 1, "1": 2 },
+      { "level": 2, "1": 3 },
+      { "level": 3, "1": 4, "2": 2 },
+      { "level": 4, "1": 4, "2": 3 },
+      { "level": 5, "1": 4, "2": 3, "3": 2 }
+    ]
+  },
+  "metadata": {
+    "source": "Player’s Handbook 2024",
+    "created_utc": "2025-10-24T00:00:00Z",
+    "checksum_tag": "cleric_v1.0_base"
+  }
+}

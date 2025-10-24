@@ -1,0 +1,388 @@
+{
+  "class_name": "Paladin",
+  "primary_ability": [
+    "Strength",
+    "Charisma"
+  ],
+  "hit_dice": "1d10 per Paladin level",
+  "saving_throws": [
+    "Wisdom",
+    "Charisma"
+  ],
+  "skill_proficiencies": {
+    "choose": 2,
+    "options": [
+      "Athletics",
+      "Insight",
+      "Intimidation",
+      "Medicine",
+      "Persuasion",
+      "Religion"
+    ]
+  },
+  "weapon_proficiencies": [
+    "Simple weapons",
+    "Martial weapons"
+  ],
+  "armor_training": [
+    "Light armor",
+    "Medium armor",
+    "Heavy armor",
+    "Shields"
+  ],
+  "starting_equipment": {
+    "option_a": [
+      "Chain Mail",
+      "Shield",
+      "Longsword",
+      "6 Javelins",
+      "Holy Symbol",
+      "Priest\u2019s Pack",
+      "9 GP"
+    ],
+    "option_b": [
+      "150 GP"
+    ]
+  },
+  "class_features": [
+    {
+      "level": 1,
+      "features": [
+        "Lay on Hands",
+        "Spellcasting",
+        "Weapon Mastery"
+      ]
+    },
+    {
+      "level": 2,
+      "features": [
+        "Fighting Style",
+        "Paladin\u2019s Smite"
+      ]
+    },
+    {
+      "level": 3,
+      "features": [
+        "Channel Divinity",
+        "Paladin Subclass"
+      ]
+    },
+    {
+      "level": 4,
+      "features": [
+        "Ability Score Improvement"
+      ]
+    },
+    {
+      "level": 5,
+      "features": [
+        "Extra Attack",
+        "Faithful Steed"
+      ]
+    },
+    {
+      "level": 6,
+      "features": [
+        "Aura of Protection"
+      ]
+    },
+    {
+      "level": 7,
+      "features": [
+        "Subclass feature"
+      ]
+    },
+    {
+      "level": 8,
+      "features": [
+        "Ability Score Improvement"
+      ]
+    },
+    {
+      "level": 9,
+      "features": [
+        "Abjure Foes"
+      ]
+    },
+    {
+      "level": 10,
+      "features": [
+        "Aura of Courage"
+      ]
+    },
+    {
+      "level": 11,
+      "features": [
+        "Radiant Strikes"
+      ]
+    },
+    {
+      "level": 12,
+      "features": [
+        "Ability Score Improvement"
+      ]
+    },
+    {
+      "level": 13,
+      "features": [
+        "Subclass feature"
+      ]
+    },
+    {
+      "level": 14,
+      "features": [
+        "Restoring Touch"
+      ]
+    },
+    {
+      "level": 15,
+      "features": [
+        "Subclass feature"
+      ]
+    },
+    {
+      "level": 16,
+      "features": [
+        "Ability Score Improvement"
+      ]
+    },
+    {
+      "level": 17,
+      "features": [
+        "Aura Expansion"
+      ]
+    },
+    {
+      "level": 18,
+      "features": [
+        "Aura Expansion"
+      ]
+    },
+    {
+      "level": 19,
+      "features": [
+        "Epic Boon"
+      ]
+    },
+    {
+      "level": 20,
+      "features": [
+        "Subclass feature"
+      ]
+    }
+  ],
+  "spellcasting": {
+    "spellcasting_ability": "Charisma",
+    "focus": "Holy Symbol",
+    "spell_list": {
+      "1st": [
+        "Bless",
+        "Command",
+        "Cure Wounds",
+        "Detect Evil and Good",
+        "Divine Favor",
+        "Searing Smite"
+      ],
+      "2nd": [
+        "Aid",
+        "Find Steed",
+        "Magic Weapon",
+        "Prayer of Healing",
+        "Zone of Truth"
+      ],
+      "3rd": [
+        "Aura of Vitality",
+        "Blinding Smite",
+        "Crusader\u2019s Mantle",
+        "Create Food and Water"
+      ],
+      "4th": [
+        "Aura of Life",
+        "Aura of Purity",
+        "Death Ward",
+        "Banishment"
+      ],
+      "5th": [
+        "Banishing Smite",
+        "Circle of Power",
+        "Destructive Wave",
+        "Raise Dead"
+      ]
+    }
+  },
+  "subclasses": {
+    "Oath of Devotion": {
+      "tenets": [
+        "Be honest",
+        "Protect the weak",
+        "Uphold your oaths"
+      ],
+      "spells": {
+        "3rd": [
+          "Protection from Evil and Good",
+          "Shield of Faith"
+        ],
+        "5th": [
+          "Aid",
+          "Zone of Truth"
+        ],
+        "9th": [
+          "Beacon of Hope",
+          "Dispel Magic"
+        ],
+        "13th": [
+          "Freedom of Movement",
+          "Guardian of Faith"
+        ],
+        "17th": [
+          "Commune",
+          "Flame Strike"
+        ]
+      },
+      "features": {
+        "3rd": [
+          "Sacred Weapon"
+        ],
+        "7th": [
+          "Aura of Devotion"
+        ],
+        "15th": [
+          "Smite of Protection"
+        ],
+        "20th": [
+          "Holy Nimbus"
+        ]
+      }
+    },
+    "Oath of Glory": {
+      "tenets": [
+        "Be known by your deeds",
+        "Face hardship with courage",
+        "Inspire others to greatness"
+      ],
+      "spells": {
+        "3rd": [
+          "Guiding Bolt",
+          "Heroism"
+        ],
+        "5th": [
+          "Enhance Ability",
+          "Magic Weapon"
+        ],
+        "9th": [
+          "Haste",
+          "Protection from Energy"
+        ],
+        "13th": [
+          "Compulsion",
+          "Freedom of Movement"
+        ],
+        "17th": [
+          "Legend Lore",
+          "Yolande\u2019s Regal Presence"
+        ]
+      },
+      "features": {
+        "3rd": [
+          "Inspiring Smite",
+          "Peerless Athlete"
+        ],
+        "7th": [
+          "Aura of Alacrity"
+        ],
+        "15th": [
+          "Glorious Defense"
+        ],
+        "20th": [
+          "Living Legend"
+        ]
+      }
+    },
+    "Oath of the Ancients": {
+      "tenets": [
+        "Kindle the light of hope",
+        "Shelter the light",
+        "Delight in art and laughter"
+      ],
+      "spells": {
+        "3rd": [
+          "Ensnaring Strike",
+          "Speak with Animals"
+        ],
+        "5th": [
+          "Misty Step",
+          "Moonbeam"
+        ],
+        "9th": [
+          "Plant Growth",
+          "Protection from Energy"
+        ],
+        "13th": [
+          "Ice Storm",
+          "Stoneskin"
+        ],
+        "17th": [
+          "Commune with Nature",
+          "Tree Stride"
+        ]
+      },
+      "features": {
+        "3rd": [
+          "Nature\u2019s Wrath"
+        ],
+        "7th": [
+          "Aura of Warding"
+        ],
+        "15th": [
+          "Undying Sentinel"
+        ],
+        "20th": [
+          "Elder Champion"
+        ]
+      }
+    },
+    "Oath of Vengeance": {
+      "tenets": [
+        "Show no mercy to the wicked",
+        "Fight injustice",
+        "Aid those harmed by evil"
+      ],
+      "spells": {
+        "3rd": [
+          "Bane",
+          "Hunter\u2019s Mark"
+        ],
+        "5th": [
+          "Hold Person",
+          "Misty Step"
+        ],
+        "9th": [
+          "Haste",
+          "Protection from Energy"
+        ],
+        "13th": [
+          "Banishment",
+          "Dimension Door"
+        ],
+        "17th": [
+          "Hold Monster",
+          "Scrying"
+        ]
+      },
+      "features": {
+        "3rd": [
+          "Vow of Enmity"
+        ],
+        "7th": [
+          "Relentless Avenger"
+        ],
+        "15th": [
+          "Soul of Vengeance"
+        ],
+        "20th": [
+          "Avenging Angel"
+        ]
+      }
+    }
+  }
+}

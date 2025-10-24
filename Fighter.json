@@ -1,0 +1,125 @@
+{
+  "class_name": "Fighter",
+  "ruleset": "PHB 2024 RAW",
+  "proficiencies": {
+    "armor": ["Light Armor", "Medium Armor", "Heavy Armor", "Shields"],
+    "weapons": ["Simple Weapons", "Martial Weapons"],
+    "tools": [],
+    "saving_throws": ["Strength", "Constitution"],
+    "skills_choose": 2,
+    "skills_from": [
+      "Acrobatics (DEX)",
+      "Animal Handling (WIS)",
+      "Athletics (STR)",
+      "History (INT)",
+      "Insight (WIS)",
+      "Intimidation (CHA)",
+      "Perception (WIS)",
+      "Survival (WIS)"
+    ]
+  },
+  "features_by_level": {
+    "1": [
+      { "name": "Fighting Style", "text_ref": "PHB2024.Fighter.FightingStyle" },
+      { "name": "Second Wind", "text_ref": "PHB2024.Fighter.SecondWind" },
+      { "name": "Weapon Mastery", "text_ref": "PHB2024.Fighter.WeaponMastery" }
+    ],
+    "2": [
+      { "name": "Action Surge (1 use)", "text_ref": "PHB2024.Fighter.ActionSurge" },
+      { "name": "Tactical Mind", "text_ref": "PHB2024.Fighter.TacticalMind" }
+    ],
+    "3": [
+      { "name": "Martial Subclass", "text_ref": "PHB2024.Fighter.Subclass" }
+    ],
+    "4": [
+      { "name": "Ability Score Improvement", "text_ref": "PHB2024.Fighter.ASI" }
+    ],
+    "5": [
+      { "name": "Extra Attack", "text_ref": "PHB2024.Fighter.ExtraAttack" },
+      { "name": "Tactical Shift", "text_ref": "PHB2024.Fighter.TacticalShift" }
+    ],
+    "6": [{ "name": "Ability Score Improvement", "text_ref": "PHB2024.Fighter.ASI" }],
+    "7": [{ "name": "Subclass Feature", "text_ref": "PHB2024.Fighter.SubclassFeature" }],
+    "8": [{ "name": "Ability Score Improvement", "text_ref": "PHB2024.Fighter.ASI" }],
+    "9": [
+      { "name": "Indomitable (1 use)", "text_ref": "PHB2024.Fighter.Indomitable" },
+      { "name": "Tactical Master", "text_ref": "PHB2024.Fighter.TacticalMaster" }
+    ],
+    "10": [{ "name": "Subclass Feature", "text_ref": "PHB2024.Fighter.SubclassFeature" }],
+    "11": [{ "name": "Two Extra Attacks", "text_ref": "PHB2024.Fighter.TwoExtraAttacks" }],
+    "12": [{ "name": "Ability Score Improvement", "text_ref": "PHB2024.Fighter.ASI" }],
+    "13": [
+      { "name": "Indomitable (2 uses)", "text_ref": "PHB2024.Fighter.IndomitableTwo" },
+      { "name": "Studied Attacks", "text_ref": "PHB2024.Fighter.StudiedAttacks" }
+    ],
+    "14": [{ "name": "Ability Score Improvement", "text_ref": "PHB2024.Fighter.ASI" }],
+    "15": [{ "name": "Subclass Feature", "text_ref": "PHB2024.Fighter.SubclassFeature" }],
+    "16": [{ "name": "Ability Score Improvement", "text_ref": "PHB2024.Fighter.ASI" }],
+    "17": [
+      { "name": "Action Surge (2 uses)", "text_ref": "PHB2024.Fighter.ActionSurgeTwo" },
+      { "name": "Indomitable (3 uses)", "text_ref": "PHB2024.Fighter.IndomitableThree" }
+    ],
+    "18": [{ "name": "Subclass Feature", "text_ref": "PHB2024.Fighter.SubclassFeature" }],
+    "19": [{ "name": "Ability Score Improvement", "text_ref": "PHB2024.Fighter.ASI" }],
+    "20": [{ "name": "Three Extra Attacks", "text_ref": "PHB2024.Fighter.ThreeExtraAttacks" }]
+  },
+  "subclasses": {
+    "Champion": {
+      "features_by_level": {
+        "3": [
+          { "name": "Improved Critical", "text_ref": "PHB2024.Fighter.Champion.ImprovedCritical" },
+          { "name": "Remarkable Athlete", "text_ref": "PHB2024.Fighter.Champion.RemarkableAthlete" }
+        ],
+        "7": [{ "name": "Additional Fighting Style", "text_ref": "PHB2024.Fighter.Champion.AdditionalFightingStyle" }],
+        "10": [{ "name": "Heroic Warrior", "text_ref": "PHB2024.Fighter.Champion.HeroicWarrior" }],
+        "15": [{ "name": "Superior Critical", "text_ref": "PHB2024.Fighter.Champion.SuperiorCritical" }],
+        "18": [{ "name": "Survivor", "text_ref": "PHB2024.Fighter.Champion.Survivor" }]
+      }
+    },
+    "Battle Master": {
+      "features_by_level": {
+        "3": [
+          { "name": "Combat Superiority", "text_ref": "PHB2024.Fighter.BattleMaster.CombatSuperiority" },
+          { "name": "Student of War", "text_ref": "PHB2024.Fighter.BattleMaster.StudentOfWar" }
+        ],
+        "7": [{ "name": "Know Your Enemy", "text_ref": "PHB2024.Fighter.BattleMaster.KnowYourEnemy" }],
+        "10": [{ "name": "Improved Combat Superiority", "text_ref": "PHB2024.Fighter.BattleMaster.ImprovedCombatSuperiority" }],
+        "15": [{ "name": "Relentless", "text_ref": "PHB2024.Fighter.BattleMaster.Relentless" }],
+        "18": [{ "name": "Ultimate Combat Superiority", "text_ref": "PHB2024.Fighter.BattleMaster.UltimateCombatSuperiority" }]
+      },
+      "maneuver_list": [
+        "Ambush", "Bait and Switch", "Commander's Strike", "Commanding Presence", "Disarming Attack",
+        "Distracting Strike", "Evasive Footwork", "Feinting Attack", "Goading Attack", "Lunging Attack",
+        "Maneuvering Attack", "Menacing Attack", "Parry", "Precision Attack", "Pushing Attack", "Rally",
+        "Riposte", "Sweeping Attack", "Tactical Assessment", "Trip Attack"
+      ]
+    },
+    "Eldritch Knight": {
+      "features_by_level": {
+        "3": [
+          { "name": "Spellcasting", "text_ref": "PHB2024.Fighter.EldritchKnight.Spellcasting" },
+          { "name": "War Bond", "text_ref": "PHB2024.Fighter.EldritchKnight.WarBond" }
+        ],
+        "7": [{ "name": "War Magic", "text_ref": "PHB2024.Fighter.EldritchKnight.WarMagic" }],
+        "10": [{ "name": "Eldritch Strike", "text_ref": "PHB2024.Fighter.EldritchKnight.EldritchStrike" }],
+        "15": [{ "name": "Arcane Charge", "text_ref": "PHB2024.Fighter.EldritchKnight.ArcaneCharge" }],
+        "18": [{ "name": "Improved War Magic", "text_ref": "PHB2024.Fighter.EldritchKnight.ImprovedWarMagic" }]
+      }
+    },
+    "Psi Warrior": {
+      "features_by_level": {
+        "3": [{ "name": "Psionic Power", "text_ref": "PHB2024.Fighter.PsiWarrior.PsionicPower" }],
+        "7": [{ "name": "Telekinetic Adept", "text_ref": "PHB2024.Fighter.PsiWarrior.TelekineticAdept" }],
+        "10": [{ "name": "Guarded Mind", "text_ref": "PHB2024.Fighter.PsiWarrior.GuardedMind" }],
+        "15": [{ "name": "Bulwark of Force", "text_ref": "PHB2024.Fighter.PsiWarrior.BulwarkOfForce" }],
+        "18": [{ "name": "Telekinetic Master", "text_ref": "PHB2024.Fighter.PsiWarrior.TelekineticMaster" }]
+      }
+    }
+  },
+  "tables": {},
+  "metadata": {
+    "source": "Player’s Handbook 2024",
+    "created_utc": "2025-10-24T00:00:00Z",
+    "checksum_tag": "fighter_v1.0_full"
+  }
+}

@@ -1,0 +1,153 @@
+{
+  "class": "Monk",
+  "primary_ability": [
+    "Dexterity",
+    "Wisdom"
+  ],
+  "hit_die": "d8",
+  "saving_throws": [
+    "Strength",
+    "Dexterity"
+  ],
+  "skill_proficiencies": [
+    "Choose 2: Acrobatics",
+    "Athletics",
+    "History",
+    "Insight",
+    "Religion",
+    "Stealth"
+  ],
+  "weapon_proficiencies": [
+    "Simple weapons",
+    "Martial weapons (Light property)"
+  ],
+  "tool_proficiencies": [
+    "Choose one type of Artisan's Tools or Musical Instrument"
+  ],
+  "armor_training": "None",
+  "starting_equipment": {
+    "A": "Spear, 5 Daggers, Artisan\u2019s Tools or Musical Instrument, Explorer\u2019s Pack, 11 GP",
+    "B": "50 GP"
+  },
+  "features": {
+    "1": [
+      "Martial Arts",
+      "Unarmored Defense"
+    ],
+    "2": [
+      "Monk\u2019s Focus",
+      "Unarmored Movement",
+      "Uncanny Metabolism"
+    ],
+    "3": [
+      "Deflect Attacks",
+      "Monk Subclass"
+    ],
+    "4": [
+      "Ability Score Improvement",
+      "Slow Fall"
+    ],
+    "5": [
+      "Extra Attack",
+      "Stunning Strike"
+    ],
+    "6": [
+      "Empowered Strikes",
+      "Subclass feature"
+    ],
+    "7": [
+      "Evasion"
+    ],
+    "9": [
+      "Acrobatic Movement"
+    ],
+    "10": [
+      "Heightened Focus",
+      "Self-Restoration"
+    ],
+    "11": [
+      "Subclass feature"
+    ],
+    "13": [
+      "Deflect Energy"
+    ],
+    "14": [
+      "Disciplined Survivor"
+    ],
+    "15": [
+      "Perfect Focus"
+    ],
+    "18": [
+      "Superior Defense"
+    ],
+    "19": [
+      "Epic Boon"
+    ],
+    "20": [
+      "Body and Mind"
+    ]
+  },
+  "subclasses": {
+    "Warrior of Mercy": {
+      "3": [
+        "Hand of Harm",
+        "Hand of Healing",
+        "Implements of Mercy"
+      ],
+      "6": [
+        "Physician\u2019s Touch"
+      ],
+      "11": [
+        "Flurry of Healing and Harm"
+      ],
+      "17": [
+        "Hand of Ultimate Mercy"
+      ]
+    },
+    "Warrior of Shadow": {
+      "3": [
+        "Shadow Arts",
+        "Darkvision",
+        "Shadowy Figments"
+      ],
+      "6": [
+        "Shadow Step"
+      ],
+      "11": [
+        "Improved Shadow Step"
+      ],
+      "17": [
+        "Cloak of Shadows"
+      ]
+    },
+    "Warrior of the Elements": {
+      "3": [
+        "Elemental Attunement",
+        "Manipulate Elements"
+      ],
+      "6": [
+        "Elemental Burst"
+      ],
+      "11": [
+        "Stride of the Elements"
+      ],
+      "17": [
+        "Elemental Epitome"
+      ]
+    },
+    "Warrior of the Open Hand": {
+      "3": [
+        "Open Hand Technique"
+      ],
+      "6": [
+        "Wholeness of Body"
+      ],
+      "11": [
+        "Fleet Step"
+      ],
+      "17": [
+        "Quivering Palm"
+      ]
+    }
+  }
+}

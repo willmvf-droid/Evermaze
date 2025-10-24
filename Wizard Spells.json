@@ -1,0 +1,1527 @@
+{
+  "class": "Wizard",
+  "source": "PHB 2024",
+  "schema": "spell_catalog.v1",
+  "levels": {
+    "0": [
+      {
+        "name": "Acid Splash",
+        "school": "Evocation",
+        "tags": []
+      },
+      {
+        "name": "Blade Ward",
+        "school": "Abjuration",
+        "tags": [
+          "C"
+        ]
+      },
+      {
+        "name": "Chill Touch",
+        "school": "Necromancy",
+        "tags": []
+      },
+      {
+        "name": "Dancing Lights",
+        "school": "Illusion",
+        "tags": [
+          "C"
+        ]
+      },
+      {
+        "name": "Elementalism",
+        "school": "Transmutation",
+        "tags": []
+      },
+      {
+        "name": "Fire Bolt",
+        "school": "Evocation",
+        "tags": []
+      },
+      {
+        "name": "Friends",
+        "school": "Enchantment",
+        "tags": [
+          "C"
+        ]
+      },
+      {
+        "name": "Light",
+        "school": "Evocation",
+        "tags": []
+      },
+      {
+        "name": "Mage Hand",
+        "school": "Conjuration",
+        "tags": []
+      },
+      {
+        "name": "Mending",
+        "school": "Transmutation",
+        "tags": []
+      },
+      {
+        "name": "Message",
+        "school": "Transmutation",
+        "tags": []
+      },
+      {
+        "name": "Mind Sliver",
+        "school": "Enchantment",
+        "tags": []
+      },
+      {
+        "name": "Minor Illusion",
+        "school": "Illusion",
+        "tags": []
+      },
+      {
+        "name": "Poison Spray",
+        "school": "Necromancy",
+        "tags": []
+      },
+      {
+        "name": "Prestidigitation",
+        "school": "Transmutation",
+        "tags": []
+      },
+      {
+        "name": "Ray of Frost",
+        "school": "Evocation",
+        "tags": []
+      },
+      {
+        "name": "Shocking Grasp",
+        "school": "Evocation",
+        "tags": []
+      },
+      {
+        "name": "Thunderclap",
+        "school": "Evocation",
+        "tags": []
+      },
+      {
+        "name": "Toll the Dead",
+        "school": "Necromancy",
+        "tags": []
+      },
+      {
+        "name": "True Strike",
+        "school": "Divination",
+        "tags": []
+      }
+    ],
+    "1": [
+      {
+        "name": "Alarm",
+        "school": "Abjuration",
+        "tags": [
+          "R"
+        ]
+      },
+      {
+        "name": "Burning Hands",
+        "school": "Evocation",
+        "tags": []
+      },
+      {
+        "name": "Charm Person",
+        "school": "Enchantment",
+        "tags": []
+      },
+      {
+        "name": "Chromatic Orb",
+        "school": "Evocation",
+        "tags": []
+      },
+      {
+        "name": "Color Spray",
+        "school": "Illusion",
+        "tags": []
+      },
+      {
+        "name": "Comprehend Languages",
+        "school": "Divination",
+        "tags": [
+          "R"
+        ]
+      },
+      {
+        "name": "Detect Magic",
+        "school": "Divination",
+        "tags": [
+          "C",
+          "R"
+        ]
+      },
+      {
+        "name": "Disguise Self",
+        "school": "Illusion",
+        "tags": []
+      },
+      {
+        "name": "Expeditious Retreat",
+        "school": "Transmutation",
+        "tags": [
+          "C"
+        ]
+      },
+      {
+        "name": "False Life",
+        "school": "Necromancy",
+        "tags": []
+      },
+      {
+        "name": "Feather Fall",
+        "school": "Transmutation",
+        "tags": []
+      },
+      {
+        "name": "Find Familiar",
+        "school": "Conjuration",
+        "tags": [
+          "R",
+          "M"
+        ]
+      },
+      {
+        "name": "Fog Cloud",
+        "school": "Conjuration",
+        "tags": [
+          "C"
+        ]
+      },
+      {
+        "name": "Grease",
+        "school": "Transmutation",
+        "tags": []
+      },
+      {
+        "name": "Ice Knife",
+        "school": "Conjuration",
+        "tags": []
+      },
+      {
+        "name": "Identify",
+        "school": "Divination",
+        "tags": [
+          "R",
+          "M"
+        ]
+      },
+      {
+        "name": "Illusory Script",
+        "school": "Illusion",
+        "tags": [
+          "R",
+          "M"
+        ]
+      },
+      {
+        "name": "Jump",
+        "school": "Transmutation",
+        "tags": []
+      },
+      {
+        "name": "Longstrider",
+        "school": "Transmutation",
+        "tags": []
+      },
+      {
+        "name": "Mage Armor",
+        "school": "Abjuration",
+        "tags": []
+      },
+      {
+        "name": "Magic Missile",
+        "school": "Evocation",
+        "tags": []
+      },
+      {
+        "name": "Protection from Evil and Good",
+        "school": "Abjuration",
+        "tags": [
+          "C",
+          "M"
+        ]
+      },
+      {
+        "name": "Ray of Sickness",
+        "school": "Necromancy",
+        "tags": []
+      },
+      {
+        "name": "Shield",
+        "school": "Abjuration",
+        "tags": []
+      },
+      {
+        "name": "Silent Image",
+        "school": "Illusion",
+        "tags": [
+          "C"
+        ]
+      },
+      {
+        "name": "Sleep",
+        "school": "Enchantment",
+        "tags": [
+          "C"
+        ]
+      },
+      {
+        "name": "Tasha's Hideous Laughter",
+        "school": "Enchantment",
+        "tags": [
+          "C"
+        ]
+      },
+      {
+        "name": "Tenser's Floating Disk",
+        "school": "Conjuration",
+        "tags": [
+          "R"
+        ]
+      },
+      {
+        "name": "Thunderwave",
+        "school": "Evocation",
+        "tags": []
+      },
+      {
+        "name": "Unseen Servant",
+        "school": "Conjuration",
+        "tags": [
+          "R"
+        ]
+      },
+      {
+        "name": "Witch Bolt",
+        "school": "Evocation",
+        "tags": [
+          "C"
+        ]
+      }
+    ],
+    "2": [
+      {
+        "name": "Alter Self",
+        "school": "Transmutation",
+        "tags": [
+          "C"
+        ]
+      },
+      {
+        "name": "Arcane Lock",
+        "school": "Abjuration",
+        "tags": []
+      },
+      {
+        "name": "Arcane Vigor",
+        "school": "Abjuration",
+        "tags": []
+      },
+      {
+        "name": "Augury",
+        "school": "Divination",
+        "tags": [
+          "R",
+          "M"
+        ]
+      },
+      {
+        "name": "Blindness/Deafness",
+        "school": "Transmutation",
+        "tags": []
+      },
+      {
+        "name": "Blur",
+        "school": "Illusion",
+        "tags": [
+          "C"
+        ]
+      },
+      {
+        "name": "Cloud of Daggers",
+        "school": "Conjuration",
+        "tags": [
+          "C"
+        ]
+      },
+      {
+        "name": "Continual Flame",
+        "school": "Evocation",
+        "tags": [
+          "M"
+        ]
+      },
+      {
+        "name": "Crown of Madness",
+        "school": "Enchantment",
+        "tags": [
+          "C"
+        ]
+      },
+      {
+        "name": "Darkness",
+        "school": "Evocation",
+        "tags": [
+          "C"
+        ]
+      },
+      {
+        "name": "Darkvision",
+        "school": "Transmutation",
+        "tags": []
+      },
+      {
+        "name": "Detect Thoughts",
+        "school": "Divination",
+        "tags": [
+          "C"
+        ]
+      },
+      {
+        "name": "Dragon's Breath",
+        "school": "Transmutation",
+        "tags": [
+          "C"
+        ]
+      },
+      {
+        "name": "Enhance Ability",
+        "school": "Transmutation",
+        "tags": [
+          "C"
+        ]
+      },
+      {
+        "name": "Enlarge/Reduce",
+        "school": "Transmutation",
+        "tags": [
+          "C"
+        ]
+      },
+      {
+        "name": "Flaming Sphere",
+        "school": "Evocation",
+        "tags": [
+          "C"
+        ]
+      },
+      {
+        "name": "Gentle Repose",
+        "school": "Necromancy",
+        "tags": [
+          "R",
+          "M"
+        ]
+      },
+      {
+        "name": "Gust of Wind",
+        "school": "Evocation",
+        "tags": [
+          "C"
+        ]
+      },
+      {
+        "name": "Hold Person",
+        "school": "Enchantment",
+        "tags": [
+          "C"
+        ]
+      },
+      {
+        "name": "Invisibility",
+        "school": "Illusion",
+        "tags": [
+          "C"
+        ]
+      },
+      {
+        "name": "Knock",
+        "school": "Transmutation",
+        "tags": []
+      },
+      {
+        "name": "Levitate",
+        "school": "Transmutation",
+        "tags": [
+          "C"
+        ]
+      },
+      {
+        "name": "Locate Object",
+        "school": "Divination",
+        "tags": [
+          "C"
+        ]
+      },
+      {
+        "name": "Magic Mouth",
+        "school": "Illusion",
+        "tags": [
+          "R",
+          "M"
+        ]
+      },
+      {
+        "name": "Magic Weapon",
+        "school": "Transmutation",
+        "tags": []
+      },
+      {
+        "name": "Melf's Acid Arrow",
+        "school": "Evocation",
+        "tags": []
+      },
+      {
+        "name": "Mind Spike",
+        "school": "Divination",
+        "tags": [
+          "C"
+        ]
+      },
+      {
+        "name": "Mirror Image",
+        "school": "Illusion",
+        "tags": []
+      },
+      {
+        "name": "Misty Step",
+        "school": "Conjuration",
+        "tags": []
+      },
+      {
+        "name": "Nystul's Magic Aura",
+        "school": "Illusion",
+        "tags": [
+          "M"
+        ]
+      },
+      {
+        "name": "Phantasmal Force",
+        "school": "Illusion",
+        "tags": [
+          "C"
+        ]
+      },
+      {
+        "name": "Ray of Enfeeblement",
+        "school": "Necromancy",
+        "tags": [
+          "C"
+        ]
+      },
+      {
+        "name": "Rope Trick",
+        "school": "Transmutation",
+        "tags": []
+      },
+      {
+        "name": "Scorching Ray",
+        "school": "Evocation",
+        "tags": []
+      },
+      {
+        "name": "See Invisibility",
+        "school": "Divination",
+        "tags": []
+      },
+      {
+        "name": "Shatter",
+        "school": "Evocation",
+        "tags": []
+      },
+      {
+        "name": "Spider Climb",
+        "school": "Transmutation",
+        "tags": [
+          "C"
+        ]
+      },
+      {
+        "name": "Suggestion",
+        "school": "Enchantment",
+        "tags": [
+          "C"
+        ]
+      },
+      {
+        "name": "Web",
+        "school": "Conjuration",
+        "tags": [
+          "C"
+        ]
+      }
+    ],
+    "3": [
+      {
+        "name": "Animate Dead",
+        "school": "Necromancy",
+        "tags": []
+      },
+      {
+        "name": "Bestow Curse",
+        "school": "Necromancy",
+        "tags": [
+          "C"
+        ]
+      },
+      {
+        "name": "Blink",
+        "school": "Transmutation",
+        "tags": []
+      },
+      {
+        "name": "Clairvoyance",
+        "school": "Divination",
+        "tags": [
+          "C",
+          "M"
+        ]
+      },
+      {
+        "name": "Counterspell",
+        "school": "Abjuration",
+        "tags": []
+      },
+      {
+        "name": "Dispel Magic",
+        "school": "Abjuration",
+        "tags": []
+      },
+      {
+        "name": "Fear",
+        "school": "Illusion",
+        "tags": [
+          "C"
+        ]
+      },
+      {
+        "name": "Feign Death",
+        "school": "Necromancy",
+        "tags": [
+          "R"
+        ]
+      },
+      {
+        "name": "Fireball",
+        "school": "Evocation",
+        "tags": []
+      },
+      {
+        "name": "Fly",
+        "school": "Transmutation",
+        "tags": [
+          "C"
+        ]
+      },
+      {
+        "name": "Gaseous Form",
+        "school": "Transmutation",
+        "tags": [
+          "C"
+        ]
+      },
+      {
+        "name": "Glyph of Warding",
+        "school": "Abjuration",
+        "tags": [
+          "M"
+        ]
+      },
+      {
+        "name": "Haste",
+        "school": "Transmutation",
+        "tags": [
+          "C"
+        ]
+      },
+      {
+        "name": "Hypnotic Pattern",
+        "school": "Illusion",
+        "tags": [
+          "C"
+        ]
+      },
+      {
+        "name": "Leomund's Tiny Hut",
+        "school": "Evocation",
+        "tags": [
+          "R"
+        ]
+      },
+      {
+        "name": "Lightning Bolt",
+        "school": "Evocation",
+        "tags": []
+      },
+      {
+        "name": "Magic Circle",
+        "school": "Abjuration",
+        "tags": [
+          "M"
+        ]
+      },
+      {
+        "name": "Major Image",
+        "school": "Illusion",
+        "tags": [
+          "C"
+        ]
+      },
+      {
+        "name": "Nondetection",
+        "school": "Abjuration",
+        "tags": [
+          "M"
+        ]
+      },
+      {
+        "name": "Phantom Steed",
+        "school": "Illusion",
+        "tags": [
+          "R"
+        ]
+      },
+      {
+        "name": "Protection from Energy",
+        "school": "Abjuration",
+        "tags": [
+          "C"
+        ]
+      },
+      {
+        "name": "Remove Curse",
+        "school": "Abjuration",
+        "tags": []
+      },
+      {
+        "name": "Sending",
+        "school": "Divination",
+        "tags": []
+      },
+      {
+        "name": "Sleet Storm",
+        "school": "Conjuration",
+        "tags": [
+          "C"
+        ]
+      },
+      {
+        "name": "Slow",
+        "school": "Transmutation",
+        "tags": [
+          "C"
+        ]
+      },
+      {
+        "name": "Speak with Dead",
+        "school": "Necromancy",
+        "tags": []
+      },
+      {
+        "name": "Stinking Cloud",
+        "school": "Conjuration",
+        "tags": [
+          "C"
+        ]
+      },
+      {
+        "name": "Summon Fey",
+        "school": "Conjuration",
+        "tags": [
+          "C",
+          "M"
+        ]
+      },
+      {
+        "name": "Summon Undead",
+        "school": "Necromancy",
+        "tags": [
+          "C"
+        ]
+      },
+      {
+        "name": "Tongues",
+        "school": "Divination",
+        "tags": []
+      },
+      {
+        "name": "Vampiric Touch",
+        "school": "Necromancy",
+        "tags": [
+          "C"
+        ]
+      },
+      {
+        "name": "Water Breathing",
+        "school": "Transmutation",
+        "tags": [
+          "R"
+        ]
+      },
+      {
+        "name": "Water Walk",
+        "school": "Transmutation",
+        "tags": [
+          "R"
+        ]
+      }
+    ],
+    "4": [
+      {
+        "name": "Arcane Eye",
+        "school": "Divination",
+        "tags": []
+      },
+      {
+        "name": "Banishment",
+        "school": "Abjuration",
+        "tags": []
+      },
+      {
+        "name": "Blight",
+        "school": "Necromancy",
+        "tags": []
+      },
+      {
+        "name": "Charm Monster",
+        "school": "Enchantment",
+        "tags": [
+          "C"
+        ]
+      },
+      {
+        "name": "Confusion",
+        "school": "Enchantment",
+        "tags": [
+          "C"
+        ]
+      },
+      {
+        "name": "Conjure Minor Elementals",
+        "school": "Conjuration",
+        "tags": [
+          "C"
+        ]
+      },
+      {
+        "name": "Control Water",
+        "school": "Transmutation",
+        "tags": [
+          "C"
+        ]
+      },
+      {
+        "name": "Dimension Door",
+        "school": "Conjuration",
+        "tags": []
+      },
+      {
+        "name": "Divination",
+        "school": "Divination",
+        "tags": [
+          "R",
+          "M"
+        ]
+      },
+      {
+        "name": "Evard's Black Tentacles",
+        "school": "Conjuration",
+        "tags": [
+          "C"
+        ]
+      },
+      {
+        "name": "Fabricate",
+        "school": "Transmutation",
+        "tags": []
+      },
+      {
+        "name": "Fire Shield",
+        "school": "Evocation",
+        "tags": []
+      },
+      {
+        "name": "Greater Invisibility",
+        "school": "Illusion",
+        "tags": []
+      },
+      {
+        "name": "Hallucinatory Terrain",
+        "school": "Illusion",
+        "tags": []
+      },
+      {
+        "name": "Ice Storm",
+        "school": "Evocation",
+        "tags": []
+      },
+      {
+        "name": "Leomund's Secret Chest",
+        "school": "Conjuration",
+        "tags": [
+          "M"
+        ]
+      },
+      {
+        "name": "Locate Creature",
+        "school": "Divination",
+        "tags": [
+          "C"
+        ]
+      },
+      {
+        "name": "Mordenkainen's Faithful Hound",
+        "school": "Conjuration",
+        "tags": []
+      },
+      {
+        "name": "Mordenkainen's Private Sanctum",
+        "school": "Abjuration",
+        "tags": [
+          "M"
+        ]
+      },
+      {
+        "name": "Otiluke's Resilient Sphere",
+        "school": "Abjuration",
+        "tags": [
+          "C"
+        ]
+      },
+      {
+        "name": "Phantasmal Killer",
+        "school": "Illusion",
+        "tags": [
+          "C"
+        ]
+      },
+      {
+        "name": "Polymorph",
+        "school": "Transmutation",
+        "tags": []
+      },
+      {
+        "name": "Stone Shape",
+        "school": "Transmutation",
+        "tags": []
+      },
+      {
+        "name": "Stoneskin",
+        "school": "Transmutation",
+        "tags": [
+          "C",
+          "M"
+        ]
+      },
+      {
+        "name": "Summon Aberration",
+        "school": "Conjuration",
+        "tags": [
+          "C",
+          "M"
+        ]
+      },
+      {
+        "name": "Summon Construct",
+        "school": "Conjuration",
+        "tags": [
+          "C",
+          "M"
+        ]
+      },
+      {
+        "name": "Summon Elemental",
+        "school": "Conjuration",
+        "tags": [
+          "C",
+          "M"
+        ]
+      },
+      {
+        "name": "Telekinesis",
+        "school": "Transmutation",
+        "tags": [
+          "C"
+        ]
+      },
+      {
+        "name": "Teleportation Circle",
+        "school": "Conjuration",
+        "tags": [
+          "C"
+        ]
+      },
+      {
+        "name": "Wall of Force",
+        "school": "Evocation",
+        "tags": [
+          "C"
+        ]
+      },
+      {
+        "name": "Wall of Stone",
+        "school": "Evocation",
+        "tags": [
+          "C"
+        ]
+      },
+      {
+        "name": "Yolande's Regal Presence",
+        "school": "Enchantment",
+        "tags": [
+          "C"
+        ]
+      }
+    ],
+    "5": [
+      {
+        "name": "Animate Objects",
+        "school": "Transmutation",
+        "tags": [
+          "C"
+        ]
+      },
+      {
+        "name": "Bigby's Hand",
+        "school": "Evocation",
+        "tags": [
+          "C"
+        ]
+      },
+      {
+        "name": "Circle of Power",
+        "school": "Abjuration",
+        "tags": [
+          "C"
+        ]
+      },
+      {
+        "name": "Cloudkill",
+        "school": "Conjuration",
+        "tags": [
+          "C"
+        ]
+      },
+      {
+        "name": "Cone of Cold",
+        "school": "Evocation",
+        "tags": []
+      },
+      {
+        "name": "Conjure Elemental",
+        "school": "Conjuration",
+        "tags": [
+          "C"
+        ]
+      },
+      {
+        "name": "Contact Other Plane",
+        "school": "Divination",
+        "tags": [
+          "R"
+        ]
+      },
+      {
+        "name": "Creation",
+        "school": "Illusion",
+        "tags": []
+      },
+      {
+        "name": "Dominate Person",
+        "school": "Enchantment",
+        "tags": [
+          "C"
+        ]
+      },
+      {
+        "name": "Dream",
+        "school": "Illusion",
+        "tags": []
+      },
+      {
+        "name": "Geas",
+        "school": "Enchantment",
+        "tags": []
+      },
+      {
+        "name": "Hold Monster",
+        "school": "Enchantment",
+        "tags": [
+          "C"
+        ]
+      },
+      {
+        "name": "Jallarzi's Storm of Radiance",
+        "school": "Evocation",
+        "tags": [
+          "C"
+        ]
+      },
+      {
+        "name": "Legend Lore",
+        "school": "Divination",
+        "tags": [
+          "M"
+        ]
+      },
+      {
+        "name": "Mislead",
+        "school": "Illusion",
+        "tags": []
+      },
+      {
+        "name": "Modify Memory",
+        "school": "Enchantment",
+        "tags": [
+          "C"
+        ]
+      },
+      {
+        "name": "Passwall",
+        "school": "Transmutation",
+        "tags": []
+      },
+      {
+        "name": "Planar Binding",
+        "school": "Abjuration",
+        "tags": [
+          "R",
+          "M"
+        ]
+      },
+      {
+        "name": "Rary's Telepathic Bond",
+        "school": "Divination",
+        "tags": [
+          "R"
+        ]
+      },
+      {
+        "name": "Scrying",
+        "school": "Divination",
+        "tags": [
+          "C",
+          "M"
+        ]
+      },
+      {
+        "name": "Seeming",
+        "school": "Illusion",
+        "tags": []
+      },
+      {
+        "name": "Steel Wind Strike",
+        "school": "Conjuration",
+        "tags": [
+          "M"
+        ]
+      },
+      {
+        "name": "Summon Dragon",
+        "school": "Conjuration",
+        "tags": [
+          "C",
+          "M"
+        ]
+      },
+      {
+        "name": "Synaptic Static",
+        "school": "Enchantment",
+        "tags": []
+      }
+    ],
+    "6": [
+      {
+        "name": "Arcane Gate",
+        "school": "Conjuration",
+        "tags": [
+          "C"
+        ]
+      },
+      {
+        "name": "Chain Lightning",
+        "school": "Evocation",
+        "tags": []
+      },
+      {
+        "name": "Circle of Death",
+        "school": "Necromancy",
+        "tags": [
+          "M"
+        ]
+      },
+      {
+        "name": "Contingency",
+        "school": "Abjuration",
+        "tags": [
+          "M"
+        ]
+      },
+      {
+        "name": "Create Undead",
+        "school": "Necromancy",
+        "tags": [
+          "M"
+        ]
+      },
+      {
+        "name": "Disintegrate",
+        "school": "Transmutation",
+        "tags": []
+      },
+      {
+        "name": "Drawmij's Instant Summons",
+        "school": "Conjuration",
+        "tags": [
+          "R",
+          "M"
+        ]
+      },
+      {
+        "name": "Eyebite",
+        "school": "Necromancy",
+        "tags": [
+          "C"
+        ]
+      },
+      {
+        "name": "Flesh to Stone",
+        "school": "Transmutation",
+        "tags": [
+          "C"
+        ]
+      },
+      {
+        "name": "Globe of Invulnerability",
+        "school": "Abjuration",
+        "tags": []
+      },
+      {
+        "name": "Guards and Wards",
+        "school": "Abjuration",
+        "tags": [
+          "M"
+        ]
+      },
+      {
+        "name": "Magic Jar",
+        "school": "Necromancy",
+        "tags": [
+          "M"
+        ]
+      },
+      {
+        "name": "Mass Suggestion",
+        "school": "Enchantment",
+        "tags": []
+      },
+      {
+        "name": "Move Earth",
+        "school": "Transmutation",
+        "tags": [
+          "C"
+        ]
+      },
+      {
+        "name": "Otiluke's Freezing Sphere",
+        "school": "Evocation",
+        "tags": []
+      },
+      {
+        "name": "Otto's Irresistible Dance",
+        "school": "Enchantment",
+        "tags": []
+      },
+      {
+        "name": "Programmed Illusion",
+        "school": "Illusion",
+        "tags": [
+          "M"
+        ]
+      },
+      {
+        "name": "Summon Fiend",
+        "school": "Conjuration",
+        "tags": [
+          "C"
+        ]
+      },
+      {
+        "name": "Sunbeam",
+        "school": "Evocation",
+        "tags": []
+      },
+      {
+        "name": "Tasha's Bubbling Cauldron",
+        "school": "Conjuration",
+        "tags": []
+      },
+      {
+        "name": "True Seeing",
+        "school": "Divination",
+        "tags": []
+      },
+      {
+        "name": "Wall of Ice",
+        "school": "Evocation",
+        "tags": []
+      }
+    ],
+    "7": [
+      {
+        "name": "Delayed Blast Fireball",
+        "school": "Evocation",
+        "tags": [
+          "C"
+        ]
+      },
+      {
+        "name": "Etherealness",
+        "school": "Conjuration",
+        "tags": []
+      },
+      {
+        "name": "Finger of Death",
+        "school": "Necromancy",
+        "tags": []
+      },
+      {
+        "name": "Forcecage",
+        "school": "Evocation",
+        "tags": [
+          "C",
+          "M"
+        ]
+      },
+      {
+        "name": "Mirage Arcane",
+        "school": "Illusion",
+        "tags": [
+          "C",
+          "M"
+        ]
+      },
+      {
+        "name": "Mordenkainen's Magnificent Mansion",
+        "school": "Conjuration",
+        "tags": [
+          "M"
+        ]
+      },
+      {
+        "name": "Mordenkainen's Sword",
+        "school": "Evocation",
+        "tags": [
+          "C"
+        ]
+      },
+      {
+        "name": "Plane Shift",
+        "school": "Conjuration",
+        "tags": [
+          "M"
+        ]
+      },
+      {
+        "name": "Prismatic Spray",
+        "school": "Evocation",
+        "tags": []
+      },
+      {
+        "name": "Project Image",
+        "school": "Illusion",
+        "tags": []
+      },
+      {
+        "name": "Reverse Gravity",
+        "school": "Transmutation",
+        "tags": [
+          "C"
+        ]
+      },
+      {
+        "name": "Sequester",
+        "school": "Transmutation",
+        "tags": [
+          "M"
+        ]
+      },
+      {
+        "name": "Simulacrum",
+        "school": "Illusion",
+        "tags": [
+          "M"
+        ]
+      },
+      {
+        "name": "Symbol",
+        "school": "Abjuration",
+        "tags": [
+          "M"
+        ]
+      },
+      {
+        "name": "Teleport",
+        "school": "Conjuration",
+        "tags": []
+      }
+    ],
+    "8": [
+      {
+        "name": "Antimagic Field",
+        "school": "Abjuration",
+        "tags": [
+          "C"
+        ]
+      },
+      {
+        "name": "Antipathy/Sympathy",
+        "school": "Enchantment",
+        "tags": []
+      },
+      {
+        "name": "Befuddlement",
+        "school": "Enchantment",
+        "tags": []
+      },
+      {
+        "name": "Clone",
+        "school": "Necromancy",
+        "tags": [
+          "M"
+        ]
+      },
+      {
+        "name": "Control Weather",
+        "school": "Transmutation",
+        "tags": [
+          "C"
+        ]
+      },
+      {
+        "name": "Demiplane",
+        "school": "Conjuration",
+        "tags": []
+      },
+      {
+        "name": "Dominate Monster",
+        "school": "Enchantment",
+        "tags": [
+          "C"
+        ]
+      },
+      {
+        "name": "Incendiary Cloud",
+        "school": "Conjuration",
+        "tags": [
+          "C"
+        ]
+      },
+      {
+        "name": "Maze",
+        "school": "Conjuration",
+        "tags": []
+      },
+      {
+        "name": "Mind Blank",
+        "school": "Abjuration",
+        "tags": []
+      },
+      {
+        "name": "Power Word Stun",
+        "school": "Enchantment",
+        "tags": []
+      },
+      {
+        "name": "Sunburst",
+        "school": "Evocation",
+        "tags": []
+      },
+      {
+        "name": "Telepathy",
+        "school": "Divination",
+        "tags": []
+      }
+    ],
+    "9": [
+      {
+        "name": "Astral Projection",
+        "school": "Necromancy",
+        "tags": [
+          "M"
+        ]
+      },
+      {
+        "name": "Foresight",
+        "school": "Divination",
+        "tags": []
+      },
+      {
+        "name": "Gate",
+        "school": "Conjuration",
+        "tags": [
+          "C",
+          "M"
+        ]
+      },
+      {
+        "name": "Imprisonment",
+        "school": "Abjuration",
+        "tags": [
+          "M"
+        ]
+      },
+      {
+        "name": "Meteor Swarm",
+        "school": "Evocation",
+        "tags": []
+      },
+      {
+        "name": "Power Word Kill",
+        "school": "Enchantment",
+        "tags": []
+      },
+      {
+        "name": "Prismatic Wall",
+        "school": "Abjuration",
+        "tags": []
+      },
+      {
+        "name": "Shapechange",
+        "school": "Transmutation",
+        "tags": [
+          "C",
+          "M"
+        ]
+      },
+      {
+        "name": "Time Stop",
+        "school": "Transmutation",
+        "tags": []
+      },
+      {
+        "name": "True Polymorph",
+        "school": "Transmutation",
+        "tags": [
+          "C"
+        ]
+      },
+      {
+        "name": "Weird",
+        "school": "Illusion",
+        "tags": [
+          "C"
+        ]
+      },
+      {
+        "name": "Wish",
+        "school": "Conjuration",
+        "tags": []
+      }
+    ]
+  }
+}

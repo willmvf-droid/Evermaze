@@ -1,0 +1,176 @@
+{
+  "class_name": "Barbarian",
+  "primary_ability": "Strength",
+  "hit_die": "d12",
+  "saving_throws": [
+    "Strength",
+    "Constitution"
+  ],
+  "skill_proficiencies": [
+    "Choose two: Animal Handling, Athletics, Intimidation, Nature, Perception, Survival"
+  ],
+  "weapon_proficiencies": [
+    "Simple weapons",
+    "Martial weapons"
+  ],
+  "armor_training": [
+    "Light armor",
+    "Medium armor",
+    "Shields"
+  ],
+  "starting_equipment": [
+    "(A) Greataxe or (B) Any martial melee weapon",
+    "(A) Two handaxes or (B) Any simple weapon",
+    "Explorer\u2019s Pack and 15 GP"
+  ],
+  "class_features": {
+    "Level 1": [
+      "Rage",
+      "Unarmored Defense",
+      "Weapon Mastery"
+    ],
+    "Level 2": [
+      "Danger Sense",
+      "Reckless Attack"
+    ],
+    "Level 3": [
+      "Barbarian Subclass",
+      "Primal Knowledge"
+    ],
+    "Level 4": [
+      "Ability Score Improvement"
+    ],
+    "Level 5": [
+      "Extra Attack",
+      "Fast Movement"
+    ],
+    "Level 7": [
+      "Feral Instinct",
+      "Instinctive Pounce"
+    ],
+    "Level 9": [
+      "Brutal Strike"
+    ],
+    "Level 11": [
+      "Relentless Rage"
+    ],
+    "Level 13": [
+      "Improved Brutal Strike"
+    ],
+    "Level 15": [
+      "Persistent Rage"
+    ],
+    "Level 17": [
+      "Improved Brutal Strike (2d10)"
+    ],
+    "Level 18": [
+      "Indomitable Might"
+    ],
+    "Level 19": [
+      "Epic Boon"
+    ],
+    "Level 20": [
+      "Primal Champion"
+    ]
+  },
+  "subclasses": {
+    "Path of the Berserker": {
+      "Level 3": "Frenzy",
+      "Level 6": "Mindless Rage",
+      "Level 10": "Retaliation",
+      "Level 14": "Intimidating Presence"
+    },
+    "Path of the Wild Heart": {
+      "Level 3": [
+        "Animal Speaker",
+        "Rage of the Wilds (Bear, Eagle, Wolf)"
+      ],
+      "Level 6": "Aspect of the Wilds (Owl, Panther, Salmon)",
+      "Level 10": "Nature Speaker",
+      "Level 14": "Power of the Wilds (Falcon, Lion, Ram)"
+    },
+    "Path of the World Tree": {
+      "Level 3": "Vitality of the Tree (Vitality Surge, Life-Giving Force)",
+      "Level 6": "Branches of the Tree",
+      "Level 10": "Battering Roots",
+      "Level 14": "Travel along the Tree"
+    },
+    "Path of the Zealot": {
+      "Level 3": [
+        "Divine Fury",
+        "Warrior of the Gods"
+      ],
+      "Level 6": "Fanatical Focus",
+      "Level 10": "Zealous Presence",
+      "Level 14": "Rage of the Gods"
+    }
+  },
+  "progression": {
+    "Rages": [
+      2,
+      2,
+      3,
+      3,
+      3,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      5,
+      5,
+      5,
+      5,
+      5,
+      6,
+      6,
+      6,
+      6
+    ],
+    "Rage Damage": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      4,
+      4,
+      4,
+      4
+    ],
+    "Weapon Mastery": [
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ]
+  }
+}

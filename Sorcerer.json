@@ -1,0 +1,184 @@
+{
+  "class": "Sorcerer",
+  "primary_ability": "Charisma",
+  "hit_die": "d6",
+  "saving_throws": [
+    "Constitution",
+    "Charisma"
+  ],
+  "armor_training": "None",
+  "weapon_proficiencies": [
+    "Simple weapons"
+  ],
+  "skill_proficiencies": [
+    "Choose two: Arcana, Deception, Insight, Intimidation, Persuasion, Religion"
+  ],
+  "features": {
+    "Level 1": [
+      "Spellcasting",
+      "Innate Sorcery"
+    ],
+    "Level 2": [
+      "Font of Magic",
+      "Metamagic"
+    ],
+    "Level 3": [
+      "Sorcerer Subclass"
+    ],
+    "Level 5": [
+      "Sorcereous Restoration"
+    ],
+    "Level 7": [
+      "Sorcery Incarnate"
+    ],
+    "Level 20": [
+      "Arcane Apotheosis"
+    ]
+  },
+  "metamagic_options": [
+    "Careful Spell",
+    "Distant Spell",
+    "Empowered Spell",
+    "Extended Spell",
+    "Heightened Spell",
+    "Quickened Spell",
+    "Seeking Spell",
+    "Subtle Spell",
+    "Transmuted Spell",
+    "Twinned Spell"
+  ],
+  "subclasses": {
+    "Aberrant Sorcery": {
+      "features": {
+        "Level 3": [
+          "Psionic Spells",
+          "Telepathic Speech"
+        ],
+        "Level 6": [
+          "Psionic Sorcery",
+          "Psychic Defenses"
+        ],
+        "Level 14": [
+          "Revelation in Flesh"
+        ],
+        "Level 18": [
+          "Warping Implosion"
+        ]
+      },
+      "spells": {
+        "3": [
+          "Arms of Hadar",
+          "Calm Emotions",
+          "Detect Thoughts",
+          "Dissonant Whispers",
+          "Mind Sliver"
+        ],
+        "5": [
+          "Hunger of Hadar",
+          "Sending"
+        ],
+        "9": [
+          "Evard\u2019s Black Tentacles",
+          "Summon Aberration"
+        ],
+        "17": [
+          "Rary\u2019s Telepathic Bond",
+          "Telekinesis"
+        ]
+      }
+    },
+    "Clockwork Sorcery": {
+      "features": {
+        "Level 3": [
+          "Clockwork Spells",
+          "Restore Balance"
+        ],
+        "Level 6": [
+          "Bastion of Law"
+        ],
+        "Level 14": [
+          "Trance of Order"
+        ],
+        "Level 18": [
+          "Clockwork Cavalcade"
+        ]
+      },
+      "spells": {
+        "3": [
+          "Aid",
+          "Alarm",
+          "Lesser Restoration",
+          "Protection from Evil and Good"
+        ],
+        "5": [
+          "Dispel Magic",
+          "Protection from Energy"
+        ],
+        "9": [
+          "Freedom of Movement",
+          "Summon Construct"
+        ],
+        "17": [
+          "Greater Restoration",
+          "Wall of Force"
+        ]
+      }
+    },
+    "Draconic Sorcery": {
+      "features": {
+        "Level 3": [
+          "Draconic Resilience",
+          "Draconic Spells"
+        ],
+        "Level 6": [
+          "Elemental Affinity"
+        ],
+        "Level 14": [
+          "Dragon Wings"
+        ],
+        "Level 18": [
+          "Dragon Companion"
+        ]
+      },
+      "spells": {
+        "3": [
+          "Alter Self",
+          "Chromatic Orb",
+          "Command",
+          "Dragon\u2019s Breath"
+        ],
+        "5": [
+          "Fear",
+          "Fly"
+        ],
+        "9": [
+          "Arcane Eye",
+          "Charm Monster"
+        ],
+        "17": [
+          "Legend Lore",
+          "Summon Dragon"
+        ]
+      }
+    },
+    "Wild Magic Sorcery": {
+      "features": {
+        "Level 3": [
+          "Wild Magic Surge",
+          "Tides of Chaos"
+        ],
+        "Level 6": [
+          "Bend Luck"
+        ],
+        "Level 14": [
+          "Controlled Chaos"
+        ],
+        "Level 18": [
+          "Tamed Surge"
+        ]
+      },
+      "wild_magic_table": "Complete 1d100 surge table from PHB 2024"
+    }
+  },
+  "spell_list_summary": "Includes all cantrips and levels 1\u20139 spells as listed in PHB 2024."
+}

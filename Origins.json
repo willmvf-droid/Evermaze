@@ -1,0 +1,314 @@
+{
+  "metadata": {
+    "title": "Origins (Backgrounds)",
+    "ruleset": "PHB 2024",
+    "source_pages": "Chapter 4: Character Origins (Acolyte \u2013 Wayfarer)",
+    "timestamp_utc": "2025-10-24T18:42:33Z"
+  },
+  "backgrounds": [
+    {
+      "name": "Acolyte",
+      "ability_score_recommendations": [
+        "Intelligence",
+        "Wisdom",
+        "Charisma"
+      ],
+      "feat_granted": "Magic Initiate (Cleric)",
+      "skill_proficiencies": [
+        "Insight",
+        "Religion"
+      ],
+      "tool_proficiency": "Calligrapher\u2019s Supplies",
+      "equipment_options": {
+        "A": "Calligrapher\u2019s Supplies, Book (prayers), Holy Symbol, Parchment (10 sheets), Robe, 8 GP",
+        "B": "50 GP"
+      },
+      "flavor": "You devoted yourself to service in a temple or sacred grove, performing rites and studying religion under a priest\u2019s guidance."
+    },
+    {
+      "name": "Artisan",
+      "ability_score_recommendations": [
+        "Strength",
+        "Dexterity",
+        "Intelligence"
+      ],
+      "feat_granted": "Crafter",
+      "skill_proficiencies": [
+        "Investigation",
+        "Persuasion"
+      ],
+      "tool_proficiency": "Artisan\u2019s Tools (any)",
+      "equipment_options": {
+        "A": "Artisan\u2019s Tools (any), 2 Pouches, Traveler\u2019s Clothes, 32 GP",
+        "B": "50 GP"
+      },
+      "flavor": "You apprenticed in a workshop, learning basic crafts and the art of customer service while developing an eye for detail."
+    },
+    {
+      "name": "Charlatan",
+      "ability_score_recommendations": [
+        "Dexterity",
+        "Constitution",
+        "Charisma"
+      ],
+      "feat_granted": "Skilled",
+      "skill_proficiencies": [
+        "Deception",
+        "Sleight of Hand"
+      ],
+      "tool_proficiency": "Forgery Kit",
+      "equipment_options": {
+        "A": "Forgery Kit, Costume, Fine Clothes, 15 GP",
+        "B": "50 GP"
+      },
+      "flavor": "You honed the art of deceit, using your charm and cunning to swindle others with false identities, forged records, and trickery."
+    },
+    {
+      "name": "Criminal",
+      "ability_score_recommendations": [
+        "Dexterity",
+        "Constitution",
+        "Intelligence"
+      ],
+      "feat_granted": "Alert",
+      "skill_proficiencies": [
+        "Sleight of Hand",
+        "Stealth"
+      ],
+      "tool_proficiency": "Thieves\u2019 Tools",
+      "equipment_options": {
+        "A": "2 Daggers, Thieves\u2019 Tools, Crowbar, 2 Pouches, Traveler\u2019s Clothes, 16 GP",
+        "B": "50 GP"
+      },
+      "flavor": "You lived among thieves and cutpurses, navigating a life of danger and secrecy in the city\u2019s alleys and shadows."
+    },
+    {
+      "name": "Entertainer",
+      "ability_score_recommendations": [
+        "Strength",
+        "Dexterity",
+        "Charisma"
+      ],
+      "feat_granted": "Musician",
+      "skill_proficiencies": [
+        "Acrobatics",
+        "Performance"
+      ],
+      "tool_proficiency": "Musical Instrument (any)",
+      "equipment_options": {
+        "A": "Musical Instrument, 2 Costumes, Mirror, Perfume, Traveler\u2019s Clothes, 11 GP",
+        "B": "50 GP"
+      },
+      "flavor": "You performed in fairs, taverns, or carnivals, thriving on applause and delighting crowds with art, music, or acrobatics."
+    },
+    {
+      "name": "Farmer",
+      "ability_score_recommendations": [
+        "Strength",
+        "Constitution",
+        "Wisdom"
+      ],
+      "feat_granted": "Tough",
+      "skill_proficiencies": [
+        "Animal Handling",
+        "Nature"
+      ],
+      "tool_proficiency": "Carpenter\u2019s Tools",
+      "equipment_options": {
+        "A": "Sickle, Carpenter\u2019s Tools, Healer\u2019s Kit, Iron Pot, Shovel, Traveler\u2019s Clothes, 30 GP",
+        "B": "50 GP"
+      },
+      "flavor": "You worked the land, tending animals and crops, learning patience and respect for nature\u2019s cycles and fury."
+    },
+    {
+      "name": "Guard",
+      "ability_score_recommendations": [
+        "Strength",
+        "Intelligence",
+        "Wisdom"
+      ],
+      "feat_granted": "Alert",
+      "skill_proficiencies": [
+        "Athletics",
+        "Perception"
+      ],
+      "tool_proficiency": "Gaming Set (any)",
+      "equipment_options": {
+        "A": "Spear, Light Crossbow, 20 Bolts, Gaming Set, Hooded Lantern, Manacles, Quiver, Traveler\u2019s Clothes, 12 GP",
+        "B": "50 GP"
+      },
+      "flavor": "You stood vigilant at your post, trained to spot danger and maintain order, protecting townsfolk from threats within and without."
+    },
+    {
+      "name": "Guide",
+      "ability_score_recommendations": [
+        "Dexterity",
+        "Constitution",
+        "Wisdom"
+      ],
+      "feat_granted": "Magic Initiate (Druid)",
+      "skill_proficiencies": [
+        "Stealth",
+        "Survival"
+      ],
+      "tool_proficiency": "Cartographer\u2019s Tools",
+      "equipment_options": {
+        "A": "Shortbow, 20 Arrows, Cartographer\u2019s Tools, Bedroll, Quiver, Tent, Traveler\u2019s Clothes, 3 GP",
+        "B": "50 GP"
+      },
+      "flavor": "You roamed the wilds, mapping trails and ruins, guiding travelers and learning the ways of beasts, weather, and the land."
+    },
+    {
+      "name": "Hermit",
+      "ability_score_recommendations": [
+        "Constitution",
+        "Wisdom",
+        "Charisma"
+      ],
+      "feat_granted": "Healer",
+      "skill_proficiencies": [
+        "Medicine",
+        "Religion"
+      ],
+      "tool_proficiency": "Herbalism Kit",
+      "equipment_options": {
+        "A": "Quarterstaff, Herbalism Kit, Bedroll, Book (philosophy), Lamp, Oil (3 flasks), Traveler\u2019s Clothes, 16 GP",
+        "B": "50 GP"
+      },
+      "flavor": "You lived in isolation, studying nature, divinity, or philosophy, finding wisdom and clarity in solitude."
+    },
+    {
+      "name": "Merchant",
+      "ability_score_recommendations": [
+        "Constitution",
+        "Intelligence",
+        "Charisma"
+      ],
+      "feat_granted": "Lucky",
+      "skill_proficiencies": [
+        "Animal Handling",
+        "Persuasion"
+      ],
+      "tool_proficiency": "Navigator\u2019s Tools",
+      "equipment_options": {
+        "A": "Navigator\u2019s Tools, 2 Pouches, Traveler\u2019s Clothes, 22 GP",
+        "B": "50 GP"
+      },
+      "flavor": "You traveled roads or seas trading goods and information, honing your skills in negotiation, appraisal, and logistics."
+    },
+    {
+      "name": "Noble",
+      "ability_score_recommendations": [
+        "Strength",
+        "Intelligence",
+        "Charisma"
+      ],
+      "feat_granted": "Skilled",
+      "skill_proficiencies": [
+        "History",
+        "Persuasion"
+      ],
+      "tool_proficiency": "Gaming Set (any)",
+      "equipment_options": {
+        "A": "Gaming Set, Fine Clothes, Perfume, 29 GP",
+        "B": "50 GP"
+      },
+      "flavor": "You were raised among the elite, tutored in leadership and etiquette, balancing privilege with responsibility and intrigue."
+    },
+    {
+      "name": "Sage",
+      "ability_score_recommendations": [
+        "Constitution",
+        "Intelligence",
+        "Wisdom"
+      ],
+      "feat_granted": "Magic Initiate (Wizard)",
+      "skill_proficiencies": [
+        "Arcana",
+        "History"
+      ],
+      "tool_proficiency": "Calligrapher\u2019s Supplies",
+      "equipment_options": {
+        "A": "Quarterstaff, Calligrapher\u2019s Supplies, Book (history), Parchment (8 sheets), Robe, 8 GP",
+        "B": "50 GP"
+      },
+      "flavor": "You spent years in study and research, gaining insight into magic, science, and lore through libraries and mentors."
+    },
+    {
+      "name": "Sailor",
+      "ability_score_recommendations": [
+        "Strength",
+        "Dexterity",
+        "Wisdom"
+      ],
+      "feat_granted": "Tavern Brawler",
+      "skill_proficiencies": [
+        "Acrobatics",
+        "Perception"
+      ],
+      "tool_proficiency": "Navigator\u2019s Tools",
+      "equipment_options": {
+        "A": "Dagger, Navigator\u2019s Tools, Rope, Traveler\u2019s Clothes, 20 GP",
+        "B": "50 GP"
+      },
+      "flavor": "You lived a life at sea, weathering storms, braving monsters, and hearing tales of the deep while traveling countless ports."
+    },
+    {
+      "name": "Soldier",
+      "ability_score_recommendations": [
+        "Strength",
+        "Dexterity",
+        "Constitution"
+      ],
+      "feat_granted": "Savage Attacker",
+      "skill_proficiencies": [
+        "Athletics",
+        "Intimidation"
+      ],
+      "tool_proficiency": "Gaming Set (any)",
+      "equipment_options": {
+        "A": "Spear, Shortbow, 20 Arrows, Gaming Set, Healer\u2019s Kit, Quiver, Traveler\u2019s Clothes, 14 GP",
+        "B": "50 GP"
+      },
+      "flavor": "You trained for war, serving in armies or mercenary bands, learning discipline, tactics, and the harsh realities of battle."
+    },
+    {
+      "name": "Scribe",
+      "ability_score_recommendations": [
+        "Dexterity",
+        "Intelligence",
+        "Wisdom"
+      ],
+      "feat_granted": "Skilled",
+      "skill_proficiencies": [
+        "Investigation",
+        "Perception"
+      ],
+      "tool_proficiency": "Calligrapher\u2019s Supplies",
+      "equipment_options": {
+        "A": "Calligrapher\u2019s Supplies, Fine Clothes, Lamp, Oil (3 flasks), Parchment (12 sheets), 23 GP",
+        "B": "50 GP"
+      },
+      "flavor": "You learned to write with precision and artistry, preserving knowledge for churches, kingdoms, or academic institutions."
+    },
+    {
+      "name": "Wayfarer",
+      "ability_score_recommendations": [
+        "Dexterity",
+        "Wisdom",
+        "Charisma"
+      ],
+      "feat_granted": "Lucky",
+      "skill_proficiencies": [
+        "Insight",
+        "Stealth"
+      ],
+      "tool_proficiency": "Thieves\u2019 Tools",
+      "equipment_options": {
+        "A": "2 Daggers, Thieves\u2019 Tools, Gaming Set (any), Bedroll, 2 Pouches, Traveler\u2019s Clothes, 16 GP",
+        "B": "50 GP"
+      },
+      "flavor": "You survived on the streets, relying on wit and luck, navigating a harsh world with resilience and a glimmer of hope."
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "metadata": {
+    "source": "Player's Handbook 2024",
+    "coverage": "A\u2013F",
+    "compiled_by": "ChatGPT",
+    "format_version": "1.0"
+  },
+  "spells": [
+    {
+      "name": "Acid Splash",
+      "level": 0,
+      "school": "Evocation",
+      "classes": [
+        "Sorcerer",
+        "Wizard"
+      ],
+      "casting_time": "Action",
+      "range": "60 feet",
+      "components": [
+        "V",
+        "S"
+      ],
+      "duration": "Instantaneous",
+      "damage": "1d6 Acid",
+      "scaling": "+1d6 at levels 5, 11, 17",
+      "save": "Dexterity (half)",
+      "notes": "Targets creatures within 5-foot radius sphere; affects up to 2 targets."
+    },
+    {
+      "name": "Aid",
+      "level": 2,
+      "school": "Abjuration",
+      "classes": [
+        "Bard",
+        "Cleric",
+        "Druid",
+        "Paladin",
+        "Ranger"
+      ],
+      "casting_time": "Action",
+      "range": "30 feet",
+      "components": [
+        "V",
+        "S",
+        "M (a strip of white cloth)"
+      ],
+      "duration": "8 hours",
+      "damage": null,
+      "scaling": "+5 HP per slot above 2nd",
+      "save": null,
+      "notes": "Increases max and current HP of up to 3 creatures."
+    },
+    {
+      "name": "Fireball",
+      "level": 3,
+      "school": "Evocation",
+      "classes": [
+        "Sorcerer",
+        "Wizard"
+      ],
+      "casting_time": "Action",
+      "range": "150 feet",
+      "components": [
+        "V",
+        "S",
+        "M (a ball of bat guano and sulfur)"
+      ],
+      "duration": "Instantaneous",
+      "damage": "8d6 Fire",
+      "scaling": "+1d6 per slot above 3rd",
+      "save": "Dexterity (half)",
+      "notes": "20-foot-radius sphere; ignites flammable objects not worn or carried."
+    },
+    {
+      "name": "Flame Strike",
+      "level": 5,
+      "school": "Evocation",
+      "classes": [
+        "Cleric"
+      ],
+      "casting_time": "Action",
+      "range": "60 feet",
+      "components": [
+        "V",
+        "S",
+        "M (a pinch of sulfur)"
+      ],
+      "duration": "Instantaneous",
+      "damage": "5d6 Fire + 5d6 Radiant",
+      "scaling": "+1d6 Fire and +1d6 Radiant per slot above 5th",
+      "save": "Dexterity (half)",
+      "notes": "40-foot-high, 10-foot-radius cylinder of divine fire."
+    }
+  ]
+}

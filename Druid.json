@@ -1,0 +1,626 @@
+{
+  "class_name": "Druid",
+  "ruleset": "PHB 2024 RAW",
+  "proficiencies": {
+    "armor": [
+      "Light Armor",
+      "Shields"
+    ],
+    "weapons": [
+      "Simple Weapons"
+    ],
+    "tools": [
+      "Herbalism Kit"
+    ],
+    "saving_throws": [
+      "Intelligence",
+      "Wisdom"
+    ],
+    "skills_choose": 2,
+    "skills_from": [
+      "Arcana (INT)",
+      "Animal Handling (WIS)",
+      "Insight (WIS)",
+      "Medicine (WIS)",
+      "Nature (INT)",
+      "Perception (WIS)",
+      "Religion (INT)",
+      "Survival (WIS)"
+    ]
+  },
+  "spellcasting": {
+    "ability": "Wisdom",
+    "cantrips_by_level": {
+      "1": 2,
+      "4": 3,
+      "10": 4
+    },
+    "prepared_formula": "WIS_mod + class_level",
+    "slots_table_ref": "druid_slots_1_20"
+  },
+  "orders": {
+    "Magician": {
+      "description": "Gain one extra Druid cantrip. Add Wisdom modifier (minimum +1) to Arcana or Nature checks."
+    },
+    "Warden": {
+      "description": "Martial weapons proficiency and training with Medium Armor."
+    }
+  },
+  "features_by_level": {
+    "1": [
+      {
+        "name": "Spellcasting",
+        "text_ref": "PHB2024.Druid.Spellcasting"
+      },
+      {
+        "name": "Druidic",
+        "text_ref": "PHB2024.Druid.Druidic"
+      },
+      {
+        "name": "Primal Order",
+        "options": [
+          "Magician",
+          "Warden"
+        ],
+        "text_ref": "PHB2024.Druid.PrimalOrder"
+      }
+    ],
+    "2": [
+      {
+        "name": "Wild Shape",
+        "text_ref": "PHB2024.Druid.WildShape"
+      },
+      {
+        "name": "Wild Companion",
+        "text_ref": "PHB2024.Druid.WildCompanion"
+      }
+    ],
+    "3": [
+      {
+        "name": "Druid Subclass",
+        "text_ref": "PHB2024.Druid.Subclass"
+      }
+    ],
+    "4": [
+      {
+        "name": "Ability Score Improvement",
+        "text_ref": "PHB2024.Druid.ASI"
+      }
+    ],
+    "5": [
+      {
+        "name": "Wild Resurgence",
+        "text_ref": "PHB2024.Druid.WildResurgence"
+      }
+    ],
+    "7": [
+      {
+        "name": "Elemental Fury",
+        "choice": [
+          "Potent Spellcasting",
+          "Primal Strike"
+        ],
+        "text_ref": "PHB2024.Druid.ElementalFury"
+      }
+    ],
+    "8": [
+      {
+        "name": "Ability Score Improvement",
+        "text_ref": "PHB2024.Druid.ASI"
+      }
+    ],
+    "10": [
+      {
+        "name": "Subclass Feature",
+        "text_ref": "PHB2024.Druid.SubclassFeature"
+      }
+    ],
+    "12": [
+      {
+        "name": "Ability Score Improvement",
+        "text_ref": "PHB2024.Druid.ASI"
+      }
+    ],
+    "14": [
+      {
+        "name": "Subclass Feature",
+        "text_ref": "PHB2024.Druid.SubclassFeature"
+      }
+    ],
+    "15": [
+      {
+        "name": "Improved Elemental Fury",
+        "text_ref": "PHB2024.Druid.ImprovedElementalFury"
+      }
+    ],
+    "16": [
+      {
+        "name": "Ability Score Improvement",
+        "text_ref": "PHB2024.Druid.ASI"
+      }
+    ],
+    "18": [
+      {
+        "name": "Beast Spells",
+        "text_ref": "PHB2024.Druid.BeastSpells"
+      }
+    ],
+    "19": [
+      {
+        "name": "Epic Boon",
+        "text_ref": "PHB2024.Druid.EpicBoon"
+      }
+    ],
+    "20": [
+      {
+        "name": "Archdruid",
+        "text_ref": "PHB2024.Druid.Archdruid"
+      }
+    ]
+  },
+  "subclasses": {
+    "Circle of the Land": {
+      "circle_spells_by_biome": {
+        "Arid": {
+          "3": [
+            "Blur",
+            "Burning Hands",
+            "Fire Bolt"
+          ],
+          "5": [
+            "Fireball"
+          ],
+          "7": [
+            "Blight"
+          ],
+          "9": [
+            "Wall of Stone"
+          ]
+        },
+        "Polar": {
+          "3": [
+            "Fog Cloud",
+            "Hold Person",
+            "Ray of Frost"
+          ],
+          "5": [
+            "Sleet Storm"
+          ],
+          "7": [
+            "Ice Storm"
+          ],
+          "9": [
+            "Cone of Cold"
+          ]
+        },
+        "Temperate": {
+          "3": [
+            "Misty Step",
+            "Shocking Grasp",
+            "Sleep"
+          ],
+          "5": [
+            "Lightning Bolt"
+          ],
+          "7": [
+            "Freedom of Movement"
+          ],
+          "9": [
+            "Tree Stride"
+          ]
+        },
+        "Tropical": {
+          "3": [
+            "Acid Splash",
+            "Ray of Sickness",
+            "Web"
+          ],
+          "5": [
+            "Stinking Cloud"
+          ],
+          "7": [
+            "Polymorph"
+          ],
+          "9": [
+            "Insect Plague"
+          ]
+        }
+      },
+      "features_by_level": {
+        "3": [
+          {
+            "name": "Land’s Aid",
+            "text_ref": "PHB2024.Druid.Land.LandsAid"
+          }
+        ],
+        "6": [
+          {
+            "name": "Natural Recovery",
+            "text_ref": "PHB2024.Druid.Land.NaturalRecovery"
+          }
+        ],
+        "10": [
+          {
+            "name": "Nature’s Ward",
+            "text_ref": "PHB2024.Druid.Land.NaturesWard"
+          }
+        ],
+        "14": [
+          {
+            "name": "Nature’s Sanctuary",
+            "text_ref": "PHB2024.Druid.Land.NaturesSanctuary"
+          }
+        ]
+      }
+    },
+    "Circle of the Moon": {
+      "spells_by_level": {
+        "3": [
+          "Cure Wounds",
+          "Moonbeam",
+          "Starry Wisp"
+        ],
+        "5": [
+          "Conjure Animals"
+        ],
+        "7": [
+          "Fount of Moonlight"
+        ],
+        "9": [
+          "Mass Cure Wounds"
+        ]
+      },
+      "features_by_level": {
+        "3": [
+          {
+            "name": "Circle Forms",
+            "text_ref": "PHB2024.Druid.Moon.CircleForms"
+          }
+        ],
+        "6": [
+          {
+            "name": "Improved Circle Forms",
+            "text_ref": "PHB2024.Druid.Moon.ImprovedCircleForms"
+          }
+        ],
+        "10": [
+          {
+            "name": "Moonlight Step",
+            "text_ref": "PHB2024.Druid.Moon.MoonlightStep"
+          }
+        ],
+        "14": [
+          {
+            "name": "Lunar Form",
+            "text_ref": "PHB2024.Druid.Moon.LunarForm"
+          }
+        ]
+      }
+    },
+    "Circle of the Sea": {
+      "spells_by_level": {
+        "3": [
+          "Fog Cloud",
+          "Gust of Wind",
+          "Ray of Frost",
+          "Shatter",
+          "Thunderwave"
+        ],
+        "5": [
+          "Lightning Bolt",
+          "Water Breathing"
+        ],
+        "7": [
+          "Control Water",
+          "Ice Storm"
+        ],
+        "9": [
+          "Conjure Elemental",
+          "Hold Monster"
+        ]
+      },
+      "features_by_level": {
+        "3": [
+          {
+            "name": "Wrath of the Sea",
+            "text_ref": "PHB2024.Druid.Sea.WrathOfTheSea"
+          }
+        ],
+        "6": [
+          {
+            "name": "Aquatic Affinity",
+            "text_ref": "PHB2024.Druid.Sea.AquaticAffinity"
+          }
+        ],
+        "10": [
+          {
+            "name": "Stormborn",
+            "text_ref": "PHB2024.Druid.Sea.Stormborn"
+          }
+        ],
+        "14": [
+          {
+            "name": "Oceanic Gift",
+            "text_ref": "PHB2024.Druid.Sea.OceanicGift"
+          }
+        ]
+      }
+    },
+    "Circle of the Stars": {
+      "features_by_level": {
+        "3": [
+          {
+            "name": "Star Map",
+            "text_ref": "PHB2024.Druid.Stars.StarMap",
+            "table_ref": "stars_star_map_table"
+          },
+          {
+            "name": "Starry Form",
+            "text_ref": "PHB2024.Druid.Stars.StarryForm"
+          }
+        ],
+        "6": [
+          {
+            "name": "Cosmic Omen",
+            "text_ref": "PHB2024.Druid.Stars.CosmicOmen"
+          }
+        ],
+        "10": [
+          {
+            "name": "Twinkling Constellations",
+            "text_ref": "PHB2024.Druid.Stars.TwinklingConstellations"
+          }
+        ],
+        "14": [
+          {
+            "name": "Full of Stars",
+            "text_ref": "PHB2024.Druid.Stars.FullOfStars"
+          }
+        ]
+      }
+    }
+  },
+  "tables": {
+    "druid_slots_1_20": [
+      {
+        "level": 1,
+        "1": 2
+      },
+      {
+        "level": 2,
+        "1": 3
+      },
+      {
+        "level": 3,
+        "1": 4,
+        "2": 2
+      },
+      {
+        "level": 4,
+        "1": 4,
+        "2": 3
+      },
+      {
+        "level": 5,
+        "1": 4,
+        "2": 3,
+        "3": 2
+      }
+    ],
+    "beast_shapes_progression": [
+      {
+        "druid_level": 2,
+        "known_forms": 2,
+        "max_cr": "0",
+        "fly_speed": "No"
+      },
+      {
+        "druid_level": 4,
+        "known_forms": 4,
+        "max_cr": "1/4",
+        "fly_speed": "No"
+      },
+      {
+        "druid_level": 6,
+        "known_forms": 6,
+        "max_cr": "1/2",
+        "fly_speed": "No"
+      },
+      {
+        "druid_level": 8,
+        "known_forms": 8,
+        "max_cr": "1",
+        "fly_speed": "Yes"
+      }
+    ],
+    "stars_star_map_table": [
+      {
+        "d6": 1,
+        "form": "Scroll with constellations"
+      },
+      {
+        "d6": 2,
+        "form": "Stone tablet drilled with holes"
+      },
+      {
+        "d6": 3,
+        "form": "Owlbear hide etched with stellar symbols"
+      },
+      {
+        "d6": 4,
+        "form": "Collection of maps in ebony cover"
+      },
+      {
+        "d6": 5,
+        "form": "Crystal engraved with starry patterns"
+      },
+      {
+        "d6": 6,
+        "form": "Glass disk etched with constellations"
+      }
+    ]
+  },
+  "spell_list": {
+    "cantrips": [
+      "Druidcraft",
+      "Elementalism",
+      "Guidance",
+      "Mending",
+      "Message",
+      "Poison Spray",
+      "Produce Flame",
+      "Resistance",
+      "Shillelagh",
+      "Spare the Dying",
+      "Starry Wisp",
+      "Thorn Whip",
+      "Thunderclap"
+    ],
+    "1": [
+      "Animal Friendship",
+      "Charm Person",
+      "Create or Destroy Water",
+      "Cure Wounds",
+      "Detect Magic",
+      "Detect Poison and Disease",
+      "Entangle",
+      "Faerie Fire",
+      "Fog Cloud",
+      "Goodberry",
+      "Healing Word",
+      "Ice Knife",
+      "Jump",
+      "Longstrider",
+      "Protection from Evil and Good",
+      "Purify Food and Drink",
+      "Speak with Animals",
+      "Thunderwave"
+    ],
+    "2": [
+      "Aid",
+      "Animal Messenger",
+      "Augury",
+      "Barkskin",
+      "Beast Sense",
+      "Continual Flame",
+      "Darkvision",
+      "Enhance Ability",
+      "Enlarge/Reduce",
+      "Find Traps",
+      "Flame Blade",
+      "Flaming Sphere",
+      "Gust of Wind",
+      "Heat Metal",
+      "Hold Person",
+      "Lesser Restoration",
+      "Locate Animals or Plants",
+      "Locate Object",
+      "Moonbeam",
+      "Pass without Trace",
+      "Protection from Poison",
+      "Spike Growth",
+      "Summon Beast"
+    ],
+    "3": [
+      "Aura of Vitality",
+      "Call Lightning",
+      "Conjure Animals",
+      "Daylight",
+      "Dispel Magic",
+      "Elemental Weapon",
+      "Feign Death",
+      "Meld into Stone",
+      "Plant Growth",
+      "Protection from Energy",
+      "Revivify",
+      "Sleet Storm",
+      "Speak with Plants",
+      "Summon Fey",
+      "Water Breathing",
+      "Water Walk",
+      "Wind Wall"
+    ],
+    "4": [
+      "Blight",
+      "Charm Monster",
+      "Confusion",
+      "Conjure Minor Elementals",
+      "Conjure Woodland Beings",
+      "Control Water",
+      "Divination",
+      "Dominate Beast",
+      "Fire Shield",
+      "Fount of Moonlight",
+      "Freedom of Movement",
+      "Giant Insect",
+      "Grasping Vine",
+      "Hallucinatory Terrain",
+      "Ice Storm",
+      "Locate Creature",
+      "Polymorph",
+      "Stone Shape",
+      "Stoneskin",
+      "Summon Elemental",
+      "Wall of Fire"
+    ],
+    "5": [
+      "Antilife Shell",
+      "Awaken",
+      "Commune with Nature",
+      "Cone of Cold",
+      "Conjure Elemental",
+      "Contagion",
+      "Geas",
+      "Greater Restoration",
+      "Insect Plague",
+      "Maelstrom",
+      "Mass Cure Wounds",
+      "Planar Binding",
+      "Reincarnate",
+      "Scrying",
+      "Tree Stride",
+      "Wall of Stone"
+    ],
+    "6": [
+      "Conjure Fey",
+      "Find the Path",
+      "Flesh to Stone",
+      "Heal",
+      "Heroes' Feast",
+      "Move Earth",
+      "Sunbeam",
+      "Transport via Plants",
+      "Wall of Thorns",
+      "Wind Walk"
+    ],
+    "7": [
+      "Fire Storm",
+      "Mirage Arcane",
+      "Plane Shift",
+      "Regenerate",
+      "Reverse Gravity",
+      "Symbol"
+    ],
+    "8": [
+      "Animal Shapes",
+      "Antipathy/Sympathy",
+      "Befuddlement",
+      "Control Weather",
+      "Earthquake",
+      "Incendiary Cloud",
+      "Sunburst",
+      "Tsunami"
+    ],
+    "9": [
+      "Foresight",
+      "Shapechange",
+      "Storm of Vengeance",
+      "True Resurrection"
+    ]
+  },
+  "metadata": {
+    "source": "Player’s Handbook 2024",
+    "created_utc": "2025-10-24T00:00:00Z",
+    "checksum_tag": "druid_v1.0_full"
+  }
+}

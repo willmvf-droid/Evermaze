@@ -1,0 +1,38 @@
+{
+  "metadata": {
+    "title": "Feats",
+    "ruleset": "PHB 2024",
+    "category_groups": [
+      "Origin",
+      "General",
+      "Fighting Style",
+      "Epic Boon"
+    ],
+    "source_pages": "PHB 2024 pp.199\u2013211",
+    "timestamp_utc": "2025-10-24T00:00:00Z"
+  },
+  "feats": [
+    {
+      "name": "Alert",
+      "category": "Origin",
+      "prerequisite": null,
+      "repeatable": false,
+      "ability_score_increase": null,
+      "benefits": [
+        "Gain proficiency in Initiative rolls.",
+        "You can swap initiative with an ally after rolling."
+      ]
+    },
+    {
+      "name": "Tough",
+      "category": "Origin",
+      "prerequisite": null,
+      "repeatable": false,
+      "ability_score_increase": null,
+      "benefits": [
+        "Increase hit point maximum by 2 \u00d7 your level when you gain this feat.",
+        "Whenever you gain a level, your hit point maximum increases by 2."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,620 @@
+{
+  "metadata": {
+    "title": "Equipment",
+    "ruleset": "PHB 2024",
+    "sections": [
+      "weapons",
+      "armor",
+      "mastery_properties",
+      "property_rules"
+    ],
+    "source_pages": "Chapter 6: Equipment (weapons p.215, properties p.214, armor p.219)",
+    "timestamp_utc": "2025-10-24T18:35:58Z"
+  },
+  "mastery_properties": {
+    "Cleave": "If you hit a creature with a melee attack roll using this weapon, you can make a melee attack roll with the weapon against a second creature within 5 feet of the first that is also within your reach. On a success, the second creature takes the weapon\u2019s damage, but don\u2019t add your ability modifier to that damage unless it\u2019s negative. You can make this extra attack only once per turn.",
+    "Graze": "If your attack roll with this weapon misses a creature, you can deal damage to that creature equal to the ability modifier you used to make the attack. This damage is the same type the weapon deals, and the damage can be increased only by increasing the ability modifier.",
+    "Nick": "When you make the extra attack of the Light property, you can make it as part of the Attack action as a Bonus Action. You can make this extra attack only once per turn.",
+    "Push": "If you hit a creature with this weapon, you can push the creature up to 10 feet straight away from you if it is Large or smaller.",
+    "Sap": "If you hit a creature with this weapon, that creature has Disadvantage on its next attack roll before the start of your next turn.",
+    "Slow": "If you hit a creature with this weapon and deal damage to it, you can reduce its Speed by 10 feet until the start of your next turn. If the creature is hit more than once by weapons that have this property, the Speed reduction doesn\u2019t exceed 10 feet.",
+    "Topple": "If you hit a creature with this weapon, you can force the creature to make a Constitution saving throw (DC 8 + the ability modifier you used to make the attack roll + your Proficiency Bonus). On a failed save, the creature has the Prone condition.",
+    "Vex": "If you hit a creature with this weapon and deal damage to the creature, you have Advantage on your next attack roll against that creature before the end of your next turn."
+  },
+  "property_rules": {
+    "Light": "A Light weapon is small and easy to handle, making it ideal for use when fighting with two weapons.",
+    "Loading": "You can fire only one piece of ammunition from a Loading weapon when you use an action, a Bonus Action, or a Reaction to fire it, regardless of the number of attacks you can normally make.",
+    "Range": "A Ranged weapon has a range in parentheses after the Ammunition or Thrown property. The range lists two numbers. The first is the weapon\u2019s normal range in feet, and the second is the weapon\u2019s long range. When attacking a target beyond normal range, you have Disadvantage on the attack roll. You can\u2019t attack a target beyond the long range.",
+    "Reach": "A Reach weapon adds 5 feet to your reach when you attack with it, as well as when determining your reach for Opportunity Attacks.",
+    "Thrown": "If a weapon has the Thrown property, you can throw the weapon to make a ranged attack, and you can draw that weapon as part of the attack. If the weapon is a Melee weapon, use the same ability modifier for the attack and damage rolls that you use for a melee attack with that weapon.",
+    "Two-Handed": "A Two-Handed weapon requires two hands when you attack with it.",
+    "Versatile": "A Versatile weapon can be used with one or two hands. A damage value in parentheses appears with the property. The weapon deals that damage when used with two hands to make a melee attack."
+  },
+  "weapons": [
+    {
+      "name": "Club",
+      "damage": "1d4 bludgeoning",
+      "properties": [
+        "Light"
+      ],
+      "mastery": "Slow",
+      "weight_lb": 2,
+      "cost": "1 sp",
+      "category": "Simple Melee"
+    },
+    {
+      "name": "Dagger",
+      "damage": "1d4 piercing",
+      "properties": [
+        "Finesse",
+        "Light",
+        "Thrown (20/60)"
+      ],
+      "mastery": "Nick",
+      "weight_lb": 1,
+      "cost": "2 gp",
+      "category": "Simple Melee"
+    },
+    {
+      "name": "Greatclub",
+      "damage": "1d8 bludgeoning",
+      "properties": [
+        "Two-Handed"
+      ],
+      "mastery": "Push",
+      "weight_lb": 10,
+      "cost": "2 sp",
+      "category": "Simple Melee"
+    },
+    {
+      "name": "Handaxe",
+      "damage": "1d6 slashing",
+      "properties": [
+        "Light",
+        "Thrown (20/60)"
+      ],
+      "mastery": "Vex",
+      "weight_lb": 2,
+      "cost": "5 gp",
+      "category": "Simple Melee"
+    },
+    {
+      "name": "Javelin",
+      "damage": "1d6 piercing",
+      "properties": [
+        "Thrown (30/120)"
+      ],
+      "mastery": "Push",
+      "weight_lb": 2,
+      "cost": "5 sp",
+      "category": "Simple Melee"
+    },
+    {
+      "name": "Light Hammer",
+      "damage": "1d4 bludgeoning",
+      "properties": [
+        "Light",
+        "Thrown (20/60)"
+      ],
+      "mastery": "Slow",
+      "weight_lb": 2,
+      "cost": "2 gp",
+      "category": "Simple Melee"
+    },
+    {
+      "name": "Mace",
+      "damage": "1d6 bludgeoning",
+      "properties": [],
+      "mastery": "Sap",
+      "weight_lb": 2,
+      "cost": "5 gp",
+      "category": "Simple Melee"
+    },
+    {
+      "name": "Quarterstaff",
+      "damage": "1d6 bludgeoning",
+      "properties": [
+        "Versatile (1d8)"
+      ],
+      "mastery": null,
+      "weight_lb": 4,
+      "cost": "2 sp",
+      "category": "Simple Melee"
+    },
+    {
+      "name": "Sickle",
+      "damage": "1d4 slashing",
+      "properties": [
+        "Light"
+      ],
+      "mastery": "Topple",
+      "weight_lb": 2,
+      "cost": "1 gp",
+      "category": "Simple Melee"
+    },
+    {
+      "name": "Spear",
+      "damage": "1d6 piercing",
+      "properties": [
+        "Thrown (20/60)",
+        "Versatile (1d8)"
+      ],
+      "mastery": "Sap",
+      "weight_lb": 3,
+      "cost": "1 gp",
+      "category": "Simple Melee"
+    },
+    {
+      "name": "Dart",
+      "damage": "1d4 piercing",
+      "properties": [
+        "Finesse",
+        "Thrown (20/60)"
+      ],
+      "mastery": "Vex",
+      "weight_lb": 0.25,
+      "cost": "5 cp",
+      "category": "Simple Ranged"
+    },
+    {
+      "name": "Light Crossbow",
+      "damage": "1d8 piercing",
+      "properties": [
+        "Ammunition (Range 80/320)",
+        "Bolt",
+        "Loading",
+        "Two-Handed"
+      ],
+      "mastery": "Vex",
+      "weight_lb": 5,
+      "cost": "25 gp",
+      "category": "Simple Ranged"
+    },
+    {
+      "name": "Shortbow",
+      "damage": "1d6 piercing",
+      "properties": [
+        "Ammunition (Range 80/320)",
+        "Arrow",
+        "Two-Handed"
+      ],
+      "mastery": "Nick",
+      "weight_lb": 2,
+      "cost": "25 gp",
+      "category": "Simple Ranged"
+    },
+    {
+      "name": "Sling",
+      "damage": "1d4 bludgeoning",
+      "properties": [
+        "Ammunition (Range 30/120)",
+        "Bullet"
+      ],
+      "mastery": "Slow",
+      "weight_lb": 0,
+      "cost": "1 sp",
+      "category": "Simple Ranged"
+    },
+    {
+      "name": "Battleaxe",
+      "damage": "1d8 slashing",
+      "properties": [
+        "Versatile (1d10)"
+      ],
+      "mastery": "Cleave",
+      "weight_lb": 4,
+      "cost": "10 gp",
+      "category": "Martial Melee"
+    },
+    {
+      "name": "Flail",
+      "damage": "1d8 bludgeoning",
+      "properties": [],
+      "mastery": "Sap",
+      "weight_lb": 2,
+      "cost": "10 gp",
+      "category": "Martial Melee"
+    },
+    {
+      "name": "Glaive",
+      "damage": "1d10 slashing",
+      "properties": [
+        "Heavy",
+        "Reach",
+        "Two-Handed"
+      ],
+      "mastery": "Graze",
+      "weight_lb": 6,
+      "cost": "20 gp",
+      "category": "Martial Melee"
+    },
+    {
+      "name": "Greataxe",
+      "damage": "1d12 slashing",
+      "properties": [
+        "Heavy",
+        "Two-Handed"
+      ],
+      "mastery": "Cleave",
+      "weight_lb": 7,
+      "cost": "30 gp",
+      "category": "Martial Melee"
+    },
+    {
+      "name": "Greatsword",
+      "damage": "2d6 slashing",
+      "properties": [
+        "Heavy",
+        "Two-Handed"
+      ],
+      "mastery": "Cleave",
+      "weight_lb": 6,
+      "cost": "50 gp",
+      "category": "Martial Melee"
+    },
+    {
+      "name": "Halberd",
+      "damage": "1d10 slashing",
+      "properties": [
+        "Heavy",
+        "Reach",
+        "Two-Handed"
+      ],
+      "mastery": "Topple",
+      "weight_lb": 6,
+      "cost": "20 gp",
+      "category": "Martial Melee"
+    },
+    {
+      "name": "Lance",
+      "damage": "1d10 piercing",
+      "properties": [
+        "Reach",
+        "Two-Handed (unless mounted)"
+      ],
+      "mastery": "Topple",
+      "weight_lb": 6,
+      "cost": "10 gp",
+      "category": "Martial Melee"
+    },
+    {
+      "name": "Longsword",
+      "damage": "1d8 slashing",
+      "properties": [
+        "Versatile (1d10)"
+      ],
+      "mastery": null,
+      "weight_lb": 3,
+      "cost": "15 gp",
+      "category": "Martial Melee"
+    },
+    {
+      "name": "Maul",
+      "damage": "2d6 bludgeoning",
+      "properties": [
+        "Heavy",
+        "Two-Handed"
+      ],
+      "mastery": "Topple",
+      "weight_lb": 10,
+      "cost": "10 gp",
+      "category": "Martial Melee"
+    },
+    {
+      "name": "Morningstar",
+      "damage": "1d8 piercing",
+      "properties": [],
+      "mastery": "Sap",
+      "weight_lb": 4,
+      "cost": "15 gp",
+      "category": "Martial Melee"
+    },
+    {
+      "name": "Pike",
+      "damage": "1d10 piercing",
+      "properties": [
+        "Heavy",
+        "Reach",
+        "Two-Handed"
+      ],
+      "mastery": null,
+      "weight_lb": 18,
+      "cost": "5 gp",
+      "category": "Martial Melee"
+    },
+    {
+      "name": "Rapier",
+      "damage": "1d8 piercing",
+      "properties": [
+        "Finesse"
+      ],
+      "mastery": null,
+      "weight_lb": 2,
+      "cost": "25 gp",
+      "category": "Martial Melee"
+    },
+    {
+      "name": "Scimitar",
+      "damage": "1d6 slashing",
+      "properties": [
+        "Finesse",
+        "Light"
+      ],
+      "mastery": "Nick",
+      "weight_lb": 3,
+      "cost": "25 gp",
+      "category": "Martial Melee"
+    },
+    {
+      "name": "Shortsword",
+      "damage": "1d6 piercing",
+      "properties": [
+        "Finesse",
+        "Light"
+      ],
+      "mastery": "Vex",
+      "weight_lb": 2,
+      "cost": "10 gp",
+      "category": "Martial Melee"
+    },
+    {
+      "name": "Trident",
+      "damage": "1d6 piercing",
+      "properties": [
+        "Thrown (20/60)",
+        "Versatile (1d10)"
+      ],
+      "mastery": "Topple",
+      "weight_lb": 4,
+      "cost": "5 gp",
+      "category": "Martial Melee"
+    },
+    {
+      "name": "Warhammer",
+      "damage": "1d8 bludgeoning",
+      "properties": [
+        "Versatile (1d10)"
+      ],
+      "mastery": null,
+      "weight_lb": 2,
+      "cost": "15 gp",
+      "category": "Martial Melee"
+    },
+    {
+      "name": "War Pick",
+      "damage": "1d8 piercing",
+      "properties": [],
+      "mastery": "Slow",
+      "weight_lb": 2,
+      "cost": "5 gp",
+      "category": "Martial Melee"
+    },
+    {
+      "name": "Whip",
+      "damage": "1d4 slashing",
+      "properties": [
+        "Finesse",
+        "Reach"
+      ],
+      "mastery": "Vex",
+      "weight_lb": 3,
+      "cost": "2 gp",
+      "category": "Martial Melee"
+    },
+    {
+      "name": "Blowgun",
+      "damage": "1 piercing",
+      "properties": [
+        "Ammunition (Range 25/100)",
+        "Needle",
+        "Loading"
+      ],
+      "mastery": "Vex",
+      "weight_lb": 1,
+      "cost": "10 gp",
+      "category": "Martial Ranged"
+    },
+    {
+      "name": "Hand Crossbow",
+      "damage": "1d6 piercing",
+      "properties": [
+        "Ammunition (Range 30/120)",
+        "Bolt",
+        "Light",
+        "Loading"
+      ],
+      "mastery": "Vex",
+      "weight_lb": 3,
+      "cost": "75 gp",
+      "category": "Martial Ranged"
+    },
+    {
+      "name": "Heavy Crossbow",
+      "damage": "1d10 piercing",
+      "properties": [
+        "Ammunition (Range 100/400)",
+        "Bolt",
+        "Heavy",
+        "Loading",
+        "Two-Handed"
+      ],
+      "mastery": null,
+      "weight_lb": 18,
+      "cost": "50 gp",
+      "category": "Martial Ranged"
+    },
+    {
+      "name": "Longbow",
+      "damage": "1d8 piercing",
+      "properties": [
+        "Ammunition (Range 150/600)",
+        "Arrow",
+        "Heavy",
+        "Two-Handed"
+      ],
+      "mastery": null,
+      "weight_lb": 2,
+      "cost": "50 gp",
+      "category": "Martial Ranged"
+    },
+    {
+      "name": "Musket",
+      "damage": "1d12 piercing",
+      "properties": [
+        "Ammunition (Range 40/120)",
+        "Bullet",
+        "Loading",
+        "Two-Handed"
+      ],
+      "mastery": "Slow",
+      "weight_lb": 10,
+      "cost": "500 gp",
+      "category": "Martial Ranged"
+    },
+    {
+      "name": "Pistol",
+      "damage": "1d10 piercing",
+      "properties": [
+        "Ammunition (Range 30/90)",
+        "Bullet",
+        "Loading"
+      ],
+      "mastery": "Vex",
+      "weight_lb": 3,
+      "cost": "250 gp",
+      "category": "Martial Ranged"
+    }
+  ],
+  "armor": [
+    {
+      "name": "Padded Armor",
+      "ac": "11 + Dex",
+      "dex_cap": null,
+      "strength_requirement": null,
+      "stealth": "Disadvantage",
+      "weight_lb": 8,
+      "cost": "5 gp",
+      "category": "Light"
+    },
+    {
+      "name": "Leather Armor",
+      "ac": "11 + Dex",
+      "dex_cap": null,
+      "strength_requirement": null,
+      "stealth": "\u2014",
+      "weight_lb": 10,
+      "cost": "10 gp",
+      "category": "Light"
+    },
+    {
+      "name": "Studded Leather Armor",
+      "ac": "12 + Dex",
+      "dex_cap": null,
+      "strength_requirement": null,
+      "stealth": "\u2014",
+      "weight_lb": 13,
+      "cost": "45 gp",
+      "category": "Light"
+    },
+    {
+      "name": "Hide Armor",
+      "ac": "12 + Dex",
+      "dex_cap": 2,
+      "strength_requirement": null,
+      "stealth": "\u2014",
+      "weight_lb": 12,
+      "cost": "10 gp",
+      "category": "Medium"
+    },
+    {
+      "name": "Chain Shirt",
+      "ac": "13 + Dex",
+      "dex_cap": 2,
+      "strength_requirement": null,
+      "stealth": "\u2014",
+      "weight_lb": 20,
+      "cost": "50 gp",
+      "category": "Medium"
+    },
+    {
+      "name": "Scale Mail",
+      "ac": "14 + Dex",
+      "dex_cap": 2,
+      "strength_requirement": null,
+      "stealth": "Disadvantage",
+      "weight_lb": 45,
+      "cost": "50 gp",
+      "category": "Medium"
+    },
+    {
+      "name": "Breastplate",
+      "ac": "14 + Dex",
+      "dex_cap": 2,
+      "strength_requirement": null,
+      "stealth": "\u2014",
+      "weight_lb": 20,
+      "cost": "300 gp",
+      "category": "Medium"
+    },
+    {
+      "name": "Half Plate Armor",
+      "ac": "15 + Dex",
+      "dex_cap": 2,
+      "strength_requirement": null,
+      "stealth": "Disadvantage",
+      "weight_lb": 40,
+      "cost": "750 gp",
+      "category": "Medium"
+    },
+    {
+      "name": "Ring Mail",
+      "ac": "14",
+      "dex_cap": null,
+      "strength_requirement": null,
+      "stealth": "Disadvantage",
+      "weight_lb": 40,
+      "cost": "30 gp",
+      "category": "Heavy"
+    },
+    {
+      "name": "Chain Mail",
+      "ac": "16",
+      "dex_cap": null,
+      "strength_requirement": 13,
+      "stealth": "Disadvantage",
+      "weight_lb": 55,
+      "cost": "75 gp",
+      "category": "Heavy"
+    },
+    {
+      "name": "Splint Armor",
+      "ac": "17",
+      "dex_cap": null,
+      "strength_requirement": 15,
+      "stealth": "Disadvantage",
+      "weight_lb": 60,
+      "cost": "200 gp",
+      "category": "Heavy"
+    },
+    {
+      "name": "Plate Armor",
+      "ac": "18",
+      "dex_cap": null,
+      "strength_requirement": 15,
+      "stealth": "Disadvantage",
+      "weight_lb": 65,
+      "cost": "1500 gp",
+      "category": "Heavy"
+    },
+    {
+      "name": "Shield",
+      "ac": "+2 AC (shield)",
+      "dex_cap": null,
+      "strength_requirement": null,
+      "stealth": "\u2014",
+      "weight_lb": 6,
+      "cost": "10 gp",
+      "category": "Shield"
+    }
+  ]
+}

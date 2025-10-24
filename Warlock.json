@@ -1,0 +1,231 @@
+{
+  "class": "Warlock",
+  "primary_ability": "Charisma",
+  "hit_die": "d8 per Warlock level",
+  "saving_throws": [
+    "Wisdom",
+    "Charisma"
+  ],
+  "skill_proficiencies": [
+    "Choose two: Arcana, Deception, History, Intimidation, Investigation, Nature, Religion"
+  ],
+  "weapon_proficiencies": [
+    "Simple weapons"
+  ],
+  "armor_training": [
+    "Light armor"
+  ],
+  "starting_equipment": [
+    "A: Leather Armor, Sickle, 2 Daggers, Arcane Focus (orb), Book (occult lore), Scholar's Pack, and 15 GP",
+    "B: 100 GP"
+  ],
+  "features": {
+    "1": [
+      "Eldritch Invocations",
+      "Pact Magic"
+    ],
+    "2": [
+      "Magical Cunning"
+    ],
+    "3": [
+      "Warlock Subclass"
+    ],
+    "4": [
+      "Ability Score Improvement"
+    ],
+    "7": [
+      "Subclass Feature"
+    ],
+    "8": [
+      "Contact Patron"
+    ],
+    "11": [
+      "Mystic Arcanum (6th-level spell)"
+    ],
+    "13": [
+      "Mystic Arcanum (7th-level spell)"
+    ],
+    "15": [
+      "Mystic Arcanum (8th-level spell)"
+    ],
+    "17": [
+      "Mystic Arcanum (9th-level spell)"
+    ],
+    "19": [
+      "Epic Boon"
+    ],
+    "20": [
+      "Eldritch Master"
+    ]
+  },
+  "eldritch_invocations": [
+    "Agonizing Blast",
+    "Armor of Shadows",
+    "Ascendant Step",
+    "Devil\u2019s Sight",
+    "Devouring Blade",
+    "Eldritch Mind",
+    "Eldritch Smite",
+    "Eldritch Spear",
+    "Fiendish Vigor",
+    "Gaze of Two Minds",
+    "Gift of the Depths",
+    "Gift of the Protectors",
+    "Investment of the Chain Master",
+    "Lessons of the First Ones",
+    "Lifedrinker",
+    "Mask of Many Faces",
+    "Master of Myriad Forms",
+    "Misty Visions",
+    "One with Shadows",
+    "Otherworldly Leap",
+    "Pact of the Blade",
+    "Pact of the Chain",
+    "Pact of the Tome",
+    "Repelling Blast",
+    "Thirsting Blade",
+    "Visions of Distant Realms",
+    "Whispers of the Grave",
+    "Witch Sight"
+  ],
+  "pacts": {
+    "Pact of the Blade": "Conjure a bonded melee weapon and use Charisma for attack and damage rolls.",
+    "Pact of the Chain": "Learn Find Familiar; choose forms like Imp, Pseudodragon, Quasit, etc.",
+    "Pact of the Tome": "Gain a Book of Shadows with 3 cantrips and 2 Ritual-tag spells from any class list."
+  },
+  "spellcasting": {
+    "cantrips": [
+      "Blade Ward",
+      "Chill Touch",
+      "Eldritch Blast",
+      "Friends",
+      "Mage Hand",
+      "Mind Sliver",
+      "Minor Illusion",
+      "Poison Spray",
+      "Prestidigitation",
+      "Thunderclap",
+      "Toll the Dead",
+      "True Strike"
+    ],
+    "level_1_spells": [
+      "Armor of Agathys",
+      "Arms of Hadar",
+      "Bane",
+      "Charm Person",
+      "Comprehend Languages",
+      "Detect Magic",
+      "Expeditious Retreat",
+      "Hellish Rebuke",
+      "Hex",
+      "Illusory Script",
+      "Protection from Evil and Good",
+      "Tasha\u2019s Hideous Laughter",
+      "Unseen Servant",
+      "Witch Bolt"
+    ],
+    "level_2_spells": [
+      "Cloud of Daggers",
+      "Crown of Madness",
+      "Darkness",
+      "Enthrall",
+      "Hold Person",
+      "Invisibility",
+      "Mirror Image",
+      "Ray of Enfeeblement",
+      "Suggestion"
+    ],
+    "level_3_spells": [
+      "Counterspell",
+      "Dispel Magic",
+      "Fear",
+      "Fly",
+      "Gaseous Form",
+      "Hunger of Hadar",
+      "Hypnotic Pattern",
+      "Major Image",
+      "Remove Curse",
+      "Tongues"
+    ],
+    "level_4_spells": [
+      "Banishment",
+      "Blight",
+      "Charm Monster",
+      "Dimension Door",
+      "Hallucinatory Terrain"
+    ],
+    "level_5_spells": [
+      "Contact Other Plane",
+      "Dream",
+      "Hold Monster",
+      "Planar Binding",
+      "Scrying"
+    ],
+    "level_6_spells": [
+      "Arcane Gate",
+      "Circle of Death",
+      "Create Undead",
+      "Summon Fiend",
+      "True Seeing"
+    ],
+    "level_7_spells": [
+      "Etherealness",
+      "Finger of Death",
+      "Plane Shift"
+    ],
+    "level_8_spells": [
+      "Befuddlement",
+      "Demiplane",
+      "Dominate Monster",
+      "Glibness"
+    ],
+    "level_9_spells": [
+      "Astral Projection",
+      "Foresight",
+      "Gate",
+      "Imprisonment",
+      "Wish"
+    ]
+  },
+  "subclasses": {
+    "Archfey Patron": {
+      "level_3_features": [
+        "Archfey Spells: Calm Emotions, Faerie Fire, Misty Step, Phantasmal Force, Sleep",
+        "Steps of the Fey: Cast Misty Step a number of times equal to Charisma modifier; gain Refreshing or Taunting Step."
+      ],
+      "level_6_feature": "Misty Escape: Turn Invisible and teleport when you take damage.",
+      "level_10_feature": "Beguiling Defenses: Immune to Charmed; can reflect psychic damage when attacked.",
+      "level_14_feature": "Bewitching Magic: Cast Misty Step after using an Enchantment or Illusion spell."
+    },
+    "Celestial Patron": {
+      "level_3_features": [
+        "Celestial Spells: Aid, Cure Wounds, Guiding Bolt, Lesser Restoration, Light, Sacred Flame",
+        "Healing Light: Bonus action healing using a pool of d6s."
+      ],
+      "level_6_feature": "Radiant Soul: Add Charisma modifier to Radiant or Fire damage; resistance to Radiant.",
+      "level_10_feature": "Celestial Resilience: Gain Temp HP when using Magical Cunning; grant to allies.",
+      "level_14_feature": "Searing Vengeance: Heal and blast enemies when an ally fails a Death Save."
+    },
+    "Fiend Patron": {
+      "level_3_features": [
+        "Fiend Spells: Burning Hands, Command, Scorching Ray, Suggestion",
+        "Dark One\u2019s Blessing: Gain Temporary HP when you reduce an enemy to 0 HP."
+      ],
+      "level_6_feature": "Dark One\u2019s Own Luck: Add 1d10 to ability checks or saves, number of times equal to Charisma modifier.",
+      "level_10_feature": "Fiendish Resilience: Choose a damage type to gain resistance to after a rest.",
+      "level_14_feature": "Hurl Through Hell: Teleport target through hell for 8d10 psychic damage."
+    },
+    "Great Old One Patron": {
+      "level_3_features": [
+        "Great Old One Spells: Detect Thoughts, Dissonant Whispers, Phantasmal Force, Tasha\u2019s Hideous Laughter",
+        "Awakened Mind: Telepathic communication within 1 mile."
+      ],
+      "level_6_feature": "Clairvoyant Combatant: Force creature to make Wisdom save or grant you advantage against it.",
+      "level_10_feature": [
+        "Eldritch Hex: When casting Hex, target has disadvantage on ability checks for chosen ability.",
+        "Thought Shield: Resistance to Psychic; reflect equal psychic damage to attacker."
+      ],
+      "level_14_feature": "Create Thrall: Modify Summon Aberration to no Concentration; summon lasts 1 minute and deals bonus psychic damage."
+    }
+  }
+}
